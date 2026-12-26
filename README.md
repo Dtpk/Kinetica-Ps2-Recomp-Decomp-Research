@@ -23,7 +23,7 @@ Please don't expect much for a decomp but please have fun with the recomp and be
 
 The recomp features controller support and key remapping for keyboard users graphics up-scaling and 2 different renderers.
 
-"26 functions of 2886 functions figured out"
+"31 functions of 2886 functions figured out"
 
 Some screen shots of the recomp....
 
