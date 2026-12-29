@@ -1,0 +1,1462 @@
+str_addr,string,func_addr,func_name,ref_pc
+001d81d8,Default,00106de4,FUN_00106de4,00106e00
+001d826c,Metal1,00106de4,FUN_00106de4,00106e4c
+001dadb8,MDL_sopV02,00113dfc,FUN_00113dfc,00113e10
+001daf20,FLwheel,00113a84,FUN_00113a84,00113cd0
+001ede24,2140,001cd6d0,FUN_001cd6d0,001cd6ec
+001ede24,2140,001ce540,FUN_001ce540,001ce55c
+001ede98,/Projects/Dynamo/----,00100e98,FUN_00100e98,00101414
+001edeb0,/Projects/Dynamo/Problem wpt %.2f %.2f %.2f,00100e98,FUN_00100e98,00101490
+001edee0,/Projects/Dynamo/Num problem wpts %d,00100e98,FUN_00100e98,00101538
+001edf10,/Projects/Dynamo/Templates/AIBikes,00102168,FUN_00102168,00102180
+001edf10,/Projects/Dynamo/Templates/AIBikes,001021dc,FUN_001021dc,001021f0
+001edf38,/Projects/Dynamo/Templates/AIBikes/%d,0010227c,FUN_0010227c,001022a0
+001edf60,Drafting Max Dist,0010227c,FUN_0010227c,0010246c
+001edf78,Drafting Min Dist,0010227c,FUN_0010227c,00102490
+001edf90,Drafting Min Time To Target,0010227c,FUN_0010227c,001024cc
+001edfb0,Look Ahead Far Dist,0010227c,FUN_0010227c,0010250c
+001edfc8,Landing Angle Adjust Time,0010227c,FUN_0010227c,0010257c
+001edfe8,/Projects/Dynamo/Templates/Bikes,001027d0,FUN_001027d0,001027dc
+001ee010,/Projects/Dynamo/Templates/Bikes/%d,0010284c,FUN_0010284c,00102858
+001ee010,/Projects/Dynamo/Templates/Bikes/%d,0010291c,FUN_0010291c,00102980
+001ee038,CamTemplFullScreen ,0010291c,FUN_0010291c,00102a80
+001ee050,MassForCollisions,0010291c,FUN_0010291c,00102adc
+001ee068,InAirCorrectionFactor,0010291c,FUN_0010291c,00102b44
+001ee080,ScrapingSlowdownFactor,0010291c,FUN_0010291c,00102b68
+001ee098,Uncontrolled Skid Factor,0010291c,FUN_0010291c,00102b8c
+001ee0b8,DragTurnDragFactor,0010291c,FUN_0010291c,00102bb4
+001ee0d0,DeadStickCorrectionFactor,0010291c,FUN_0010291c,00102c4c
+001ee0f0,MaxTurnRateInASkid,0010291c,FUN_0010291c,00102c70
+001ee108,NormalToSkidTurnFactor,0010291c,FUN_0010291c,00102c90
+001ee120,DirectionChangeFactor,0010291c,FUN_0010291c,00102cb4
+001ee138,SkidCorrectionAngle,0010291c,FUN_0010291c,00102cf4
+001ee150,Minimum_DragTurnSpeed,0010291c,FUN_0010291c,00102d28
+001ee168,TurningHighSpeed,0010291c,FUN_0010291c,00102da4
+001ee180,TurningSpeed_DragTurn,0010291c,FUN_0010291c,00102e30
+001ee198,Max_On_Roof_Time,0010291c,FUN_0010291c,00102e4c
+001ee1b0,PitchDelay_InAir,0010291c,FUN_0010291c,00102e70
+001ee1c8,PitchScaleLength_InAir,0010291c,FUN_0010291c,00102e94
+001ee1e0,TurningSpeed_InAir,0010291c,FUN_0010291c,00102ec0
+001ee1f8,PitchSpeed_InAir,0010291c,FUN_0010291c,00102ee8
+001ee210,MaxBankingAngle_InAir,0010291c,FUN_0010291c,00102f10
+001ee228,TopSpeed_BoostSurface,0010291c,FUN_0010291c,00102fec
+001ee240,Skidding_BoostChargeRate,0010291c,FUN_0010291c,0010303c
+001ee260,BoostOutOfSkid_WOO,0010291c,FUN_0010291c,00103064
+001ee278,BoostOutOfSkid_Duration,0010291c,FUN_0010291c,0010308c
+001ee290,BoostOutOfSkid_HP,0010291c,FUN_0010291c,001030c0
+001ee2a8,DraftCone_Length,0010291c,FUN_0010291c,001030e4
+001ee2c0,DraftCone_WidthScalar,0010291c,FUN_0010291c,00103110
+001ee2d8,Drafting_BoostChargeRate,0010291c,FUN_0010291c,00103148
+001ee2f8,MinGroundStuntSpeed,0010291c,FUN_0010291c,00103180
+001ee310,AirLeftSpinLength,0010291c,FUN_0010291c,0010319c
+001ee328,AirRightSpinLength,0010291c,FUN_0010291c,001031c0
+001ee340,AirLeftRollLength,0010291c,FUN_0010291c,001031e4
+001ee358,AirRightRollLength,0010291c,FUN_0010291c,00103208
+001ee370,AirForwardFlipLength,0010291c,FUN_0010291c,0010322c
+001ee388,AirBackFlipLength,0010291c,FUN_0010291c,00103250
+001ee3a0,GroundStunt1Length,0010291c,FUN_0010291c,00103304
+001ee3b8,GroundStunt2Length,0010291c,FUN_0010291c,00103328
+001ee3d0,GroundStunt3Length,0010291c,FUN_0010291c,0010334c
+001ee3e8,GroundStunt4Length,0010291c,FUN_0010291c,00103388
+001ee400,AirLeftSpinValue,0010291c,FUN_0010291c,001033ac
+001ee418,AirRightSpinValue,0010291c,FUN_0010291c,001033d4
+001ee430,AirLeftRollValue,0010291c,FUN_0010291c,001033fc
+001ee448,AirRightRollValue,0010291c,FUN_0010291c,00103424
+001ee460,AirForwardFlipValue,0010291c,FUN_0010291c,0010344c
+001ee478,AirBackFlipValue,0010291c,FUN_0010291c,00103474
+001ee490,GroundStunt1Value,0010291c,FUN_0010291c,0010353c
+001ee4a8,GroundStunt2Value,0010291c,FUN_0010291c,00103564
+001ee4c0,GroundStunt3Value,0010291c,FUN_0010291c,0010358c
+001ee4d8,GroundStunt4Value,0010291c,FUN_0010291c,001035c8
+001ee4f0,TractionModifier,0010291c,FUN_0010291c,001036f0
+001ee508,Low to High GearChange,0010291c,FUN_0010291c,00103714
+001ee520,High to Low GearChange,0010291c,FUN_0010291c,00103750
+001ee538,%s/--DONT MESS BELOW HERE--,0010291c,FUN_0010291c,00103cac
+001ee558,BoostFrontWheelGlow R1,0010291c,FUN_0010291c,00103cd8
+001ee570,BoostFrontWheelGlow G1,0010291c,FUN_0010291c,00103cfc
+001ee588,BoostFrontWheelGlow B1,0010291c,FUN_0010291c,00103d20
+001ee5a0,BoostFrontWheelGlow A1,0010291c,FUN_0010291c,00103d44
+001ee5b8,BoostFrontWheelGlow R2,0010291c,FUN_0010291c,00103d68
+001ee5d0,BoostFrontWheelGlow G2,0010291c,FUN_0010291c,00103d8c
+001ee5e8,BoostFrontWheelGlow B2,0010291c,FUN_0010291c,00103db0
+001ee600,BoostFrontWheelGlow A2,0010291c,FUN_0010291c,00103dec
+001ee618,BoostRearWheelGlow R1,0010291c,FUN_0010291c,00103e08
+001ee630,BoostRearWheelGlow G1,0010291c,FUN_0010291c,00103e2c
+001ee648,BoostRearWheelGlow B1,0010291c,FUN_0010291c,00103e50
+001ee660,BoostRearWheelGlow A1,0010291c,FUN_0010291c,00103e74
+001ee678,BoostRearWheelGlow R2,0010291c,FUN_0010291c,00103e98
+001ee690,BoostRearWheelGlow G2,0010291c,FUN_0010291c,00103ebc
+001ee6a8,BoostRearWheelGlow B2,0010291c,FUN_0010291c,00103ee0
+001ee6c0,BoostRearWheelGlow A2,0010291c,FUN_0010291c,00103f1c
+001ee6d8,StuntFrontWheelGlow R1,0010291c,FUN_0010291c,00103f38
+001ee6f0,StuntFrontWheelGlow G1,0010291c,FUN_0010291c,00103f5c
+001ee708,StuntFrontWheelGlow B1,0010291c,FUN_0010291c,00103f80
+001ee720,StuntFrontWheelGlow A1,0010291c,FUN_0010291c,00103fa4
+001ee738,StuntFrontWheelGlow R2,0010291c,FUN_0010291c,00103fc8
+001ee750,StuntFrontWheelGlow G2,0010291c,FUN_0010291c,00103fec
+001ee768,StuntFrontWheelGlow B2,0010291c,FUN_0010291c,00104010
+001ee780,StuntFrontWheelGlow A2,0010291c,FUN_0010291c,0010404c
+001ee798,StuntRearWheelGlow R1,0010291c,FUN_0010291c,00104068
+001ee7b0,StuntRearWheelGlow G1,0010291c,FUN_0010291c,0010408c
+001ee7c8,StuntRearWheelGlow B1,0010291c,FUN_0010291c,001040b0
+001ee7e0,StuntRearWheelGlow A1,0010291c,FUN_0010291c,001040d4
+001ee7f8,StuntRearWheelGlow R2,0010291c,FUN_0010291c,001040f8
+001ee810,StuntRearWheelGlow G2,0010291c,FUN_0010291c,0010411c
+001ee828,StuntRearWheelGlow B2,0010291c,FUN_0010291c,00104140
+001ee840,StuntRearWheelGlow A2,0010291c,FUN_0010291c,00104168
+001ee858,BikeRearWheelRadius,0010291c,FUN_0010291c,0010418c
+001ee870,BikeFrontWheelRadius,0010291c,FUN_0010291c,001041b0
+001ee888,SkidmarkWidthFrLeft,0010291c,FUN_0010291c,001041d0
+001ee8a0,SkidmarkWidthFrRight,0010291c,FUN_0010291c,001041f4
+001ee8b8,SkidmarkWidthBkLeft,0010291c,FUN_0010291c,00104218
+001ee8d0,SkidmarkWidthBkRight,0010291c,FUN_0010291c,00104254
+001ee8e8,Bike LOD Distance,0010291c,FUN_0010291c,001042ec
+001ee900,/Projects/Dynamo/Templates/Cameras,001048c8,FUN_001048c8,001048d4
+001ee928,/Projects/Dynamo/Templates/Cameras/Demo_%d,00104944,FUN_00104944,00104968
+001ee928,/Projects/Dynamo/Templates/Cameras/Demo_%d,00104a3c,FUN_00104a3c,00104ab0
+001ee958,/Projects/Dynamo/Templates/Cameras/%d,00104944,FUN_00104944,001049b8
+001ee958,/Projects/Dynamo/Templates/Cameras/%d,00104a3c,FUN_00104a3c,00104ad0
+001ee980,Collision Detection,00104a3c,FUN_00104a3c,00104bd4
+001ee998,AboveCamDistance,00104a3c,FUN_00104a3c,00104c5c
+001ee9b0,Y_Distance_HighGear,00104a3c,FUN_00104a3c,0010505c
+001ee9c8,Y_Distance_LowGear,00104a3c,FUN_00104a3c,0010508c
+001ee9e0,X_OutsideTurnDistance,00104a3c,FUN_00104a3c,001050f4
+001ee9f8,Y_OutsideTurnDistance,00104a3c,FUN_00104a3c,00105124
+001eea10,Z_OutsideTurnDistance,00104a3c,FUN_00104a3c,00105154
+001eea28,X_InsideLoopDistance,00104a3c,FUN_00104a3c,0010518c
+001eea40,Y_InsideLoopDistance,00104a3c,FUN_00104a3c,001051bc
+001eea58,Z_InsideLoopDistance,00104a3c,FUN_00104a3c,001051ec
+001eea70,X_ReverseDistance,00104a3c,FUN_00104a3c,0010522c
+001eea88,Y_ReverseDistance,00104a3c,FUN_00104a3c,0010525c
+001eeaa0,Z_ReverseDistance,00104a3c,FUN_00104a3c,00105284
+001eeab8,X_RearViewDistance,00104a3c,FUN_00104a3c,001053fc
+001eead0,Y_RearViewDistance,00104a3c,FUN_00104a3c,0010542c
+001eeae8,Z_RearViewDistance,00104a3c,FUN_00104a3c,0010545c
+001eeb00,X_RearViewTargetOffset,00104a3c,FUN_00104a3c,0010548c
+001eeb18,Y_RearViewTargetOffset,00104a3c,FUN_00104a3c,001054bc
+001eeb30,Z_RearViewTargetOffset,00104a3c,FUN_00104a3c,001054ec
+001eeb48,X_AirTargetOffset,00104a3c,FUN_00104a3c,0010552c
+001eeb60,Y_AirTargetOffset,00104a3c,FUN_00104a3c,0010555c
+001eeb78,Z_AirTargetOffset,00104a3c,FUN_00104a3c,0010558c
+001eeb90,MaxOverallDistance,00104a3c,FUN_00104a3c,001055d4
+001eeba8,MaxTargetDistance,00104a3c,FUN_00104a3c,00105608
+001eebc0,DampingOfTargetOffset,00104a3c,FUN_00104a3c,001056d4
+001eebd8,VelVSForwardRatio_Ground,00104a3c,FUN_00104a3c,00105704
+001eebf8,VelVSForwardRatio_Air,00104a3c,FUN_00104a3c,00105734
+001eec10,/Projects/Dynamo/Templates/Contenders,00105c70,FUN_00105c70,00105c88
+001eec10,/Projects/Dynamo/Templates/Contenders,00105ce4,FUN_00105ce4,00105cf8
+001eec38,/Projects/Dynamo/Templates/Contenders/%d,00105d84,FUN_00105d84,00105da4
+001eec68,AI Bike Template,00105d84,FUN_00105d84,00105ddc
+001eec80,/Projects/Dynamo/Templates/LevelSettings,00105fe0,FUN_00105fe0,00105ff8
+001eec80,/Projects/Dynamo/Templates/LevelSettings,00106054,FUN_00106054,00106068
+001eecb0,Start Daytona Duration,0010637c,FUN_0010637c,00106414
+001eecc8,Start Daytona First Bike,0010637c,FUN_0010637c,00106434
+001eece8,Start Daytona Last Bike,0010637c,FUN_0010637c,00106460
+001eed00,Start Daytona Bikes Affected,0010637c,FUN_0010637c,00106494
+001eed20,Daytona Ahead Bikes Affected,0010637c,FUN_0010637c,001064b0
+001eed40,Daytona Behind Bikes Affected,0010637c,FUN_0010637c,001064d4
+001eed60,Daytona Top Bikes,0010637c,FUN_0010637c,00106504
+001eed78,%s/DaytonaAffected,0010637c,FUN_0010637c,00106524
+001eed90,%s/DaytonaUnaffected,0010637c,FUN_0010637c,00106550
+001eeda8,%s/DaytonaTopBikes,0010637c,FUN_0010637c,0010657c
+001eedc0,/Projects/Dynamo/Templates/LevelSettings/%d,001065fc,FUN_001065fc,00106638
+001eedf0,Number Of Bikes 1P,001065fc,FUN_001065fc,0010669c
+001eee08,Number Of Bikes 2P,001065fc,FUN_001065fc,001066c0
+001eee20,Number Of Laps 1P,001065fc,FUN_001065fc,001066e4
+001eee38,Number Of Laps 2P,001065fc,FUN_001065fc,00106718
+001eee50,Mario Start Likelihood,001065fc,FUN_001065fc,0010673c
+001eee68,Ground Stunt Likelihood,001065fc,FUN_001065fc,00106760
+001eee80,Ground Stunt Delay,001065fc,FUN_001065fc,00106784
+001eee98,Air Stunt Likelihood,001065fc,FUN_001065fc,001067a8
+001eeeb0,%s/Daytona1PSingleRace,001065fc,FUN_001065fc,00106828
+001eeec8,/Projects/Dynamo/Templates/SheetFX,00106d28,FUN_00106d28,00106d8c
+001eeef0,/Projects/Dynamo/Templates/SheetFX/%d_%s,00106de4,FUN_00106de4,00106e60
+001eef20,/Projects/Dynamo/Templates/SheetFX/%d,00106de4,FUN_00106de4,00106e7c
+001eef48,%s_Particles___FOUND,00106de4,FUN_00106de4,00107074
+001eef60,%s_Particles_Normal_Weight,00106de4,FUN_00106de4,001070b0
+001eef80,%s_Particles_Velocity_Weight,00106de4,FUN_00106de4,001070e4
+001eefa0,%s_Particles_Min_Velocity,00106de4,FUN_00106de4,00107118
+001eefc0,%s_Particles_Velocity_Factor,00106de4,FUN_00106de4,0010714c
+001eefe0,%s_Particles_Rate_Factor,00106de4,FUN_00106de4,00107184
+001ef000,%s_Particles_Max_Rate,00106de4,FUN_00106de4,001071b8
+001ef018,%s_Particles_Min_Rate,00106de4,FUN_00106de4,001071ec
+001ef030,%s_Particles_Spread,00106de4,FUN_00106de4,00107220
+001ef048,%s_Particles___NONE,00106de4,FUN_00106de4,0010725c
+001ef060,%s_Sound___FOUND,00106de4,FUN_00106de4,001072f4
+001ef078,%s_Sound_Volume_Mod,00106de4,FUN_00106de4,00107328
+001ef090,%s_Sound_MinSpeed,00106de4,FUN_00106de4,00107364
+001ef0a8,MemCard_Required,001075f0,FUN_001075f0,00107600
+001ef0c0,Race_Time1String,001075f0,FUN_001075f0,0010772c
+001ef0d8,Race_Time2String,001075f0,FUN_001075f0,00107734
+001ef0f0,Race_Time3String,001075f0,FUN_001075f0,0010773c
+001ef108,Race_Time4String,001075f0,FUN_001075f0,0010777c
+001ef120,Race_Time5String,001075f0,FUN_001075f0,001077bc
+001ef138,Race_Time6String,001075f0,FUN_001075f0,00107784
+001ef150,Race_Time7String,001075f0,FUN_001075f0,001077cc
+001ef168,Race_Time8String,001075f0,FUN_001075f0,001078c4
+001ef180,Race_Time9String,001075f0,FUN_001075f0,001078d0
+001ef198,Race_Time10String,001075f0,FUN_001075f0,001077e4
+001ef1b0,Race_Time11String,001075f0,FUN_001075f0,001078d8
+001ef1c8,Race_Time12String,001075f0,FUN_001075f0,0010780c
+001ef1e0,HUD1_LapFinished,001075f0,FUN_001075f0,00107c5c
+001ef1f8,HUD1_LapTimeString,001075f0,FUN_001075f0,00107c80
+001ef210,HUD1_BestLapTimeString,001075f0,FUN_001075f0,00107c88
+001ef228,HUD1_LowHighReverse,001075f0,FUN_001075f0,00107afc
+001ef240,HUD1_RaceTimeString,001075f0,FUN_001075f0,00107d28
+001ef258,HUD1_Stunt1Frame,001075f0,FUN_001075f0,00107dac
+001ef270,HUD1_Stunt1Status,001075f0,FUN_001075f0,00107dc8
+001ef288,HUD1_Stunt2Frame,001075f0,FUN_001075f0,00107e60
+001ef2a0,HUD1_Stunt2Status,001075f0,FUN_001075f0,00107e70
+001ef2b8,HUD1_Stunt3Frame,001075f0,FUN_001075f0,00107c14
+001ef2d0,HUD1_Stunt3Status,001075f0,FUN_001075f0,00107ec8
+001ef2e8,HUD1_Stunt4Frame,001075f0,FUN_001075f0,00107f08
+001ef300,HUD1_Stunt4Status,001075f0,FUN_001075f0,00107f38
+001ef318,HUD1_Stunt5Frame,001075f0,FUN_001075f0,00107cb0
+001ef330,HUD1_Stunt5Status,001075f0,FUN_001075f0,00107fe8
+001ef348,HUD1_Stunt6Frame,001075f0,FUN_001075f0,0010803c
+001ef360,HUD1_Stunt6Status,001075f0,FUN_001075f0,00107cd8
+001ef378,HUD1_Stunt7Frame,001075f0,FUN_001075f0,001080c4
+001ef390,HUD1_Stunt7Status,001075f0,FUN_001075f0,001080cc
+001ef3a8,HUD1_Stunt8Frame,001075f0,FUN_001075f0,0010821c
+001ef3c0,HUD1_Stunt8Status,001075f0,FUN_001075f0,00108228
+001ef3d8,HUD1_StuntComboNumber,001075f0,FUN_001075f0,0010826c
+001ef3f0,HUD1_PickupStatus,001075f0,FUN_001075f0,0010831c
+001ef408,HUD2_LapFinished,001075f0,FUN_001075f0,00108544
+001ef420,HUD2_LapTimeString,001075f0,FUN_001075f0,001085b0
+001ef438,HUD2_BestLapTimeString,001075f0,FUN_001075f0,001085c4
+001ef450,HUD2_LowHighReverse,001075f0,FUN_001075f0,00108620
+001ef468,HUD2_RaceTimeString,001075f0,FUN_001075f0,001086e8
+001ef480,HUD2_Stunt1Frame,001075f0,FUN_001075f0,00108790
+001ef498,HUD2_Stunt1Status,001075f0,FUN_001075f0,001087ac
+001ef4b0,HUD2_Stunt2Frame,001075f0,FUN_001075f0,0010881c
+001ef4c8,HUD2_Stunt2Status,001075f0,FUN_001075f0,0010884c
+001ef4e0,HUD2_Stunt3Frame,001075f0,FUN_001075f0,0010888c
+001ef4f8,HUD2_Stunt3Status,001075f0,FUN_001075f0,001088b4
+001ef510,HUD2_Stunt4Frame,001075f0,FUN_001075f0,0010898c
+001ef528,HUD2_Stunt4Status,001075f0,FUN_001075f0,001089b0
+001ef540,HUD2_Stunt5Frame,001075f0,FUN_001075f0,00108a00
+001ef558,HUD2_Stunt5Status,001075f0,FUN_001075f0,00108a0c
+001ef570,HUD2_Stunt6Frame,001075f0,FUN_001075f0,00108a78
+001ef588,HUD2_Stunt6Status,001075f0,FUN_001075f0,00108a9c
+001ef5a0,HUD2_Stunt7Frame,001075f0,FUN_001075f0,00108b5c
+001ef5b8,HUD2_Stunt7Status,001075f0,FUN_001075f0,00108b6c
+001ef5d0,HUD2_Stunt8Frame,001075f0,FUN_001075f0,00108bd4
+001ef5e8,HUD2_Stunt8Status,001075f0,FUN_001075f0,00108c10
+001ef600,HUD2_StuntComboNumber,001075f0,FUN_001075f0,00108c34
+001ef618,HUD2_PickupStatus,001075f0,FUN_001075f0,00108d10
+001ef630,HUD_NumberOfBikes,001075f0,FUN_001075f0,00108ddc
+001ef648,HUD_NumberOfLaps,001075f0,FUN_001075f0,00108e20
+001ef660,HUD_ReplayHasRestarted,001075f0,FUN_001075f0,00108f84
+001ef660,HUD_ReplayHasRestarted,0010a30c,FUN_0010a30c,0010a430
+001ef678,HUD_RestartSeason,001075f0,FUN_001075f0,00108fbc
+001ef678,HUD_RestartSeason,0010a30c,FUN_0010a30c,0010a480
+001ef690,HUD_RestartSeries,001075f0,FUN_001075f0,00108fe0
+001ef690,HUD_RestartSeries,0010a30c,FUN_0010a30c,0010a4a8
+001ef6a8,HUD_StartCountdown,001075f0,FUN_001075f0,00109080
+001ef6a8,HUD_StartCountdown,0010a30c,FUN_0010a30c,0010a4d0
+001ef6c0,HUD_SeasonPosition,001075f0,FUN_001075f0,001090a4
+001ef6d8,HUD_RacesLeftInSeason,001075f0,FUN_001075f0,001090e0
+001ef6f0,HUD_SeriesWinner,001075f0,FUN_001075f0,001090f8
+001ef708,HUD_RacesLeftInSeries,001075f0,FUN_001075f0,00109128
+001ef720,LoadingScreenDone,001075f0,FUN_001075f0,00109258
+001ef720,LoadingScreenDone,0010a30c,FUN_0010a30c,0010a570
+001ef738,ShowBestTrackTimeScreen,001075f0,FUN_001075f0,00109350
+001ef750,Shell_StartScreen,001075f0,FUN_001075f0,00109374
+001ef768,MP_NumberOfTracks,001075f0,FUN_001075f0,001096b4
+001ef768,MP_NumberOfTracks,0010a30c,FUN_0010a30c,0010aa98
+001ef780,MP_NumberOfBikes,001075f0,FUN_001075f0,001096e0
+001ef780,MP_NumberOfBikes,0010a30c,FUN_0010a30c,0010aac0
+001ef798,MP_TrackChoiceMethod,001075f0,FUN_001075f0,00109704
+001ef798,MP_TrackChoiceMethod,0010a30c,FUN_0010a30c,0010aae8
+001ef7b0,UnlockedNameEntry,001075f0,FUN_001075f0,00109fd0
+001ef7b0,UnlockedNameEntry,0010a30c,FUN_0010a30c,0010ac00
+001ef7c8,EverythingUnlocked,001075f0,FUN_001075f0,00109ff8
+001ef7e0,BestTrackTimeArray,0010a090,FUN_0010a090,0010a1fc
+001ef7f8,BestTrackTimeNameArray,0010a090,FUN_0010a090,0010a2a0
+001ef7f8,BestTrackTimeNameArray,0010a30c,FUN_0010a30c,0010ac54
+001ef810,MemCard_CardStatus,0010afec,FUN_0010afec,0010b010
+001ef828,MemCard_Unformat,0010afec,FUN_0010afec,0010b044
+001ef840,MemCard_FileStatus,0010afec,FUN_0010afec,0010b09c
+001ef858,/BASCUS-97132KINETICA/BASCUS-97132KINETICA,0010afec,FUN_0010afec,0010b0b0
+001ef858,/BASCUS-97132KINETICA/BASCUS-97132KINETICA,0010afec,FUN_0010afec,0010b120
+001ef858,/BASCUS-97132KINETICA/BASCUS-97132KINETICA,0010afec,FUN_0010afec,0010b184
+001ef8a8,/Projects/Dynamo/Cameras/Camera1,0011d238,FUN_0011d238,0011d55c
+001ef8d0,/Projects/Dynamo/Cameras/Camera2,0011d238,FUN_0011d238,0011d57c
+001ef8f8,Explicit Camera Template,0011d238,FUN_0011d238,0011d914
+001ef918,/Projects/Dynamo/DemoModeIcon,00120f14,FUN_00120f14,00120f28
+001ef938,/Projects/Dynamo,00121740,FUN_00121740,00121778
+001ef938,/Projects/Dynamo,0012350c,FUN_0012350c,00123724
+001ef938,/Projects/Dynamo,00131f24,FUN_00131f24,0013245c
+001ef938,/Projects/Dynamo,001326ac,FUN_001326ac,001326ec
+001ef938,/Projects/Dynamo,00132ea4,FUN_00132ea4,00132efc
+001ef980,/Projects/Dynamo/Settings,00129a0c,FUN_00129a0c,00129a24
+001ef980,/Projects/Dynamo/Settings,00129a80,FUN_00129a80,00129a8c
+001ef9a0,%s/LevelSettings,00129a80,FUN_00129a80,00129b3c
+001ef9b8,Level %d Template,00129a80,FUN_00129a80,00129b74
+001ef9d0,%s/LevelSettings/----,00129a80,FUN_00129a80,00129bb8
+001ef9e8,Level %d Best Time,00129a80,FUN_00129a80,00129be8
+001efa00,Level %d Best Name,00129a80,FUN_00129a80,00129c28
+001efa18,Number of Players,00129a80,FUN_00129a80,00129c64
+001efa30,Number of Cameras,00129a80,FUN_00129a80,00129c8c
+001efa48,Max Number Of Bikes,00129a80,FUN_00129a80,00129cb8
+001efa60,Split Screen Mode,00129a80,FUN_00129a80,00129ce8
+001efa78,Motion Blur in Game Mode,00129a80,FUN_00129a80,00129d08
+001efa98,Control Style P1,00129a80,FUN_00129a80,00129d34
+001efab0,Control Style P2,00129a80,FUN_00129a80,00129d74
+001efac8,Contender Template P1,00129a80,FUN_00129a80,00129db8
+001efae0,Contender Template P2,00129a80,FUN_00129a80,00129df8
+001efaf8,MarioStartTurboLength,00129a80,FUN_00129a80,00129e5c
+001efb10,MarioStartWindowOfOppurtunity,00129a80,FUN_00129a80,00129e94
+001efb30,PickupRespawnTime,00129a80,FUN_00129a80,00129eb0
+001efb48,PickupEmitterInner,00129a80,FUN_00129a80,00129ed4
+001efb60,PickupEmitterOuter,00129a80,FUN_00129a80,00129ef8
+001efb78,PickupCollisionRadius,00129a80,FUN_00129a80,00129f34
+001efb90,RouletteSpinDuration,00129a80,FUN_00129a80,00129f50
+001efba8,BoostSyphonCapacityPerSecond,00129a80,FUN_00129a80,00129f74
+001efbc8,DraftingPickupDuration,00129a80,FUN_00129a80,00129f98
+001efbe0,FasterStuntPickupDuration,00129a80,FUN_00129a80,00129fbc
+001efc00,FasterStuntPickupFactor,00129a80,FUN_00129a80,00129fe0
+001efc18,PercentageBoostDelayDuration,00129a80,FUN_00129a80,0012a004
+001efc38,InfiniteBoostPickupDuration,00129a80,FUN_00129a80,0012a028
+001efc58,SuperBoostPickupDuration,00129a80,FUN_00129a80,0012a04c
+001efc78,SuperBoostTopSpeed,00129a80,FUN_00129a80,0012a078
+001efc90,SuperBoostDrainModifier,00129a80,FUN_00129a80,0012a098
+001efca8,BoostBonusPercentage,00129a80,FUN_00129a80,0012a0bc
+001efcc0,BurstBikeDisableDuration,00129a80,FUN_00129a80,0012a0f8
+001efce0,Chance FasterStunts,00129a80,FUN_00129a80,0012a15c
+001efcf8,Chance InfiniteBoost,00129a80,FUN_00129a80,0012a180
+001efd10,Chance SuperBoost,00129a80,FUN_00129a80,0012a1a4
+001efd28,Chance PercentageBoost,00129a80,FUN_00129a80,0012a1e0
+001efd40,Demo Mode Enabled,00129a80,FUN_00129a80,0012a204
+001efd58, Demo Mode Time In Level,00129a80,FUN_00129a80,0012a210
+001efd78, Demo Mode Camera Switch Time,00129a80,FUN_00129a80,0012a234
+001efd98, Demo Mode Bike Switch Time,00129a80,FUN_00129a80,0012a258
+001efdb8, Demo Mode Time In Title,00129a80,FUN_00129a80,0012a27c
+001efdd8, Demo Mode Camera Base Zoom,00129a80,FUN_00129a80,0012a2a0
+001efdf8, Demo Mode Camera Zoom Per Meter,00129a80,FUN_00129a80,0012a2d0
+001efe20,Motion Blur in Demo Mode,00129a80,FUN_00129a80,0012a300
+001efe40,Show Replay Info,00129a80,FUN_00129a80,0012a34c
+001efe58,Sound_Directionality,00129a80,FUN_00129a80,0012a38c
+001efe70,Bike_Emitter_Inner,00129a80,FUN_00129a80,0012a3b0
+001efe88,Bike_Emitter_Outer,00129a80,FUN_00129a80,0012a3ec
+001efea0,Screen Shot Mode,00129a80,FUN_00129a80,0012a458
+001efeb8,Show Progress Meter,00129a80,FUN_00129a80,0012a47c
+001efed0, ProgressMeter HUD1P Start X,00129a80,FUN_00129a80,0012a498
+001efef0, ProgressMeter HUD1P Start Y,00129a80,FUN_00129a80,0012a4bc
+001eff10, ProgressMeter HUD1P End X,00129a80,FUN_00129a80,0012a4e0
+001eff30, ProgressMeter HUD1P End Y,00129a80,FUN_00129a80,0012a51c
+001eff50, ProgressMeter HUD2PV Start X,00129a80,FUN_00129a80,0012a538
+001eff70, ProgressMeter HUD2PV Start Y,00129a80,FUN_00129a80,0012a55c
+001eff90, ProgressMeter HUD2PV End X,00129a80,FUN_00129a80,0012a580
+001effb0, ProgressMeter HUD2PV End Y,00129a80,FUN_00129a80,0012a5bc
+001effd0, ProgressMeter HUD2PLV Start X,00129a80,FUN_00129a80,0012a5d8
+001efff0, ProgressMeter HUD2PLV Start Y,00129a80,FUN_00129a80,0012a5fc
+001f0010, ProgressMeter HUD2PLV End X,00129a80,FUN_00129a80,0012a620
+001f0030, ProgressMeter HUD2PLV End Y,00129a80,FUN_00129a80,0012a65c
+001f0050, ProgressMeter HUD2PH Start X,00129a80,FUN_00129a80,0012a678
+001f0070, ProgressMeter HUD2PH Start Y,00129a80,FUN_00129a80,0012a69c
+001f0090, ProgressMeter HUD2PH End X,00129a80,FUN_00129a80,0012a6c0
+001f00b0, ProgressMeter HUD2PH End Y,00129a80,FUN_00129a80,0012a6fc
+001f00d0, ProgressMeter HUD2PLH Start X,00129a80,FUN_00129a80,0012a718
+001f00f0, ProgressMeter HUD2PLH Start Y,00129a80,FUN_00129a80,0012a73c
+001f0110, ProgressMeter HUD2PLH End X,00129a80,FUN_00129a80,0012a760
+001f0130, ProgressMeter HUD2PLH End Y,00129a80,FUN_00129a80,0012a79c
+001f0150, SFX user volume,00129a80,FUN_00129a80,0012a85c
+001f0168, Music user volume,00129a80,FUN_00129a80,0012a898
+001f0180, SFX group volume,00129a80,FUN_00129a80,0012a8b4
+001f0198, Music group volume,00129a80,FUN_00129a80,0012a8d8
+001f01b0, Pause group volume,00129a80,FUN_00129a80,0012a8fc
+001f01c8, Engine group volume,00129a80,FUN_00129a80,0012a938
+001f01e0,Show Trigger Context Info,00129a80,FUN_00129a80,0012a95c
+001f0200,Show Bike Coordinates,00129a80,FUN_00129a80,0012a970
+001f0218,Show Waypoint Spheres,00129a80,FUN_00129a80,0012a998
+001f0230,Show Waypoint Splines,00129a80,FUN_00129a80,0012a9ac
+001f0248,Show Flash Variables,00129a80,FUN_00129a80,0012a9c0
+001f0260,Show Bike Labels,00129a80,FUN_00129a80,0012a9d4
+001f02a8,\movies\winsea%02d.pss,0012aed0,FUN_0012aed0,0012af2c
+001f02c0,\movies\SoundMax.pss,0012aed0,FUN_0012aed0,0012afa0
+001f02d8,\movies\SM01.pss,0012aed0,FUN_0012aed0,0012afac
+001f02f0,\movies\intro.pss,0012aed0,FUN_0012aed0,0012afbc
+001f05d8,WAD/level_%02d.wad,0012f448,FUN_0012f448,0012f46c
+001f05f0,/Projects/Dynamo/Shell,0012f4cc,FUN_0012f4cc,0012f4d8
+001f0608,Default WAD file,0012f4cc,FUN_0012f4cc,0012f528
+001f0620,WAD/frontend.WAD,0012fa68,FUN_0012fa68,0012fa94
+001f0638,WAD/level_%02d.WAD,001302ec,FUN_001302ec,0013033c
+001f0650,/Projects/Dynamo/Cameras,00131f24,FUN_00131f24,00132470
+001f0670,/Projects/Dynamo/Templates,00131f24,FUN_00131f24,0013247c
+001f0690,/Projects/Dynamo/Toggle_DebugHUD,001326ac,FUN_001326ac,001326dc
+001f06b8,Show Bike Drafting Cones,001326ac,FUN_001326ac,00132710
+001f06d8,AI Pause Physics,001326ac,FUN_001326ac,00132738
+001f06f0,JoypadCentreRadius,001326ac,FUN_001326ac,001327a0
+001f0708,/System/Resource/Dynamo,001326ac,FUN_001326ac,001327b8
+001f0720,/Projects/Dynamo/SurfaceProperties,001326ac,FUN_001326ac,001327cc
+001f0748,/System/Resource,001326ac,FUN_001326ac,001327c4
+001f0798,/System/Sound/Tracks,00132974,FUN_00132974,00132980
+001f0798,/System/Sound/Tracks,00132974,FUN_00132974,00132a94
+001f07b0,/System/Sound/Start Music,00132974,FUN_00132974,00132b5c
+001f07d0,/System/Sound/Start Movie,00132974,FUN_00132974,00132b94
+001f07f0,\SOUND\STREAMS\%s;1,00132d78,FUN_00132d78,00132da4
+001f13a0,Error : too many engine loads=======================================,001385f4,FUN_001385f4,00138624
+001f13e8,"Error: Name too long: %s > %d chars
+",001385f4,FUN_001385f4,00138644
+001f13e8,"Error: Name too long: %s > %d chars
+",00138824,FUN_00138824,00138850
+001f1410,Error too many unloads============================================================,001386e4,FUN_001386e4,0013870c
+001f1468,"error: sceSifBindRpc 
+",00138d38,FUN_00138d38,00138d94
+001f1480,Virtual File System 0.4,00184b5c,FUN_00184b5c,00184c48
+001f1480,Virtual File System 0.4,00184b5c,FUN_00184b5c,00184c50
+001f1487, File System 0.4,00184b5c,FUN_00184b5c,00184c4c
+001f1488,File System 0.4,00184b5c,FUN_00184b5c,00184c58
+001f148f,stem 0.4,00184b5c,FUN_00184b5c,00184c54
+001f1490,tem 0.4,00184b5c,FUN_00184b5c,00184c60
+001f1580,"Oops. Problem in 'dmadbug.cpp': '%s' p=0x%x != pnext=0x%x
+",00140338,FUN_00140338,00140350
+001f15c0,"
+--- DMA listing from address 0x8%x -------------------------
+
+",0014036c,FUN_0014036c,001403b8
+001f1600,"
+-----------------------------------------------------------------
+",0014036c,FUN_0014036c,0014074c
+001f1600,"
+-----------------------------------------------------------------
+",00140784,FUN_00140784,00140828
+001f1648,"
+--- VIF listing from address 0x8%x (%d qwc) -----------------
+
+",00140784,FUN_00140784,001407a8
+001f1690,"INCORRECT QWC VALUE
+",00140784,FUN_00140784,001407cc
+001f16a8,Fog_NumberOfPlanes,001418a4,FUN_001418a4,00141968
+001f16c0,Fog_AlphaDivisor,001418a4,FUN_001418a4,00141a24
+001f16d8,"HeapZone = 0x%x-0x%x (%dK)
+",0014d6b0,FUN_0014d6b0,0014d750
+001f16f8," %8d free blocks, total size = %8d (%8x), [avg = %8d]
+",0014d6b0,FUN_0014d6b0,0014d774
+001f1730," %8d used blocks, total size = %8d (%8x), [avg = %8d]
+",0014d6b0,FUN_0014d6b0,0014d7a4
+001f1768," %8d used blocks are 'small'
+",0014d6b0,FUN_0014d6b0,0014d7cc
+001f1788,"this heap = '%s'
+",0014e978,FUN_0014e978,0014e998
+001f17a0,"before, free bytes = %d
+",0014e978,FUN_0014e978,0014e9b0
+001f17c0,"after, free bytes = %d
+",0014e978,FUN_0014e978,0014e9cc
+001f17d8,"Cannot load '%s'
+",0014ec20,FUN_0014ec20,0014ec74
+001f17f0,"========================== decode MPEG2 ============= %d ===========
+",0014ed74,FUN_0014ed74,0014ed94
+001f1838,"Can't Open file %s
+",0014f058,FUN_0014f058,0014f214
+001f1850,"pts buffer overflow
+",00150300,FUN_00150300,001503e8
+001f1868,"Cannot open '%s'(sceCdSearchFile)
+",00150728,FUN_00150728,00150910
+001f1890,"Cannot open '%s'(sceOpen)
+",00150728,FUN_00150728,00150954
+001f18b0,"sceLseek() fails (%s): %d
+",00150728,FUN_00150728,00150988
+001f18d0,"sceLseek() fails (%s)
+",00150728,FUN_00150728,001509c0
+001f18e8,"buf must be 64-byte aligned!
+",00150a40,FUN_00150a40,00150a70
+001f1908,"DMA ADD not active
+",00150eec,FUN_00150eec,00150f34
+001f1920,"decode thread: aborted
+",00151dec,FUN_00151dec,00151f60
+001f1938,sceMpegGetPicture() decode error,00151dec,FUN_00151dec,00151e60
+001f1960,"
+DepthOfField_32Bit(): not supported yet
+",0015acdc,FUN_0015acdc,0015acec
+001f1990,"
+DepthOfField_16Bit(): zone arrangement not supported
+",0015acfc,FUN_0015acfc,0015ae98
+001f1990,"
+DepthOfField_16Bit(): zone arrangement not supported
+",0015acfc,FUN_0015acfc,0015aea8
+001f19c8,"
+DepthOfField(): bad NumZones or FocusZone
+",0015aed0,FUN_0015aed0,0015af30
+001f19f8,FS_Result__%s_%d,0015c508,FUN_0015c508,0015c5a4
+001f1a10,* Flash Trace: %s,0015ca04,FUN_0015ca04,0015ca14
+001f1a28,/System/Resource/Sheet%d,00174118,FUN_00174118,00174858
+001f1a48,surface materials,00174118,FUN_00174118,00174860
+001f1a60,numTotalLeafPrims,00174118,FUN_00174118,00174ba4
+001f1a78,numTotalPropMats,00174118,FUN_00174118,00174c28
+001f1a90,numTotalAtrEntries,00174118,FUN_00174118,00174c6c
+001f1aa8,numTotalTriggers,00174118,FUN_00174118,00174cf4
+001f1ac0,numTotalOccluders,00174118,FUN_00174118,00174d38
+001f1ad8,sound/engines/%s,0017c1a8,FUN_0017c1a8,0017c1c4
+001f1af0,/System/Sound/Engines,0017c26c,FUN_0017c26c,0017c2d4
+001f1af0,/System/Sound/Engines,0017c88c,FUN_0017c88c,0017c8a4
+001f1b08,/System/Sound/Toggle_Handles,0017d8e4,FUN_0017d8e4,0017dad0
+001f1b28,Virtual File System 0.6,00184b5c,FUN_00184b5c,00184cc0
+001f1b40,change directory,00185088,FUN_00185088,001850a4
+001f1b58,delete file/directory,001852b8,FUN_001852b8,001852d4
+001f1b70,create symlink/hardlink,00185318,FUN_00185318,00185354
+001f1b88,/System/Performance,00185800,FUN_00185800,001858a4
+001f1ba0,/System/Performance/Toggle_Profiler,00185800,FUN_00185800,001858b0
+001f1bc8,/System/Performance/Profile_PC0,00185800,FUN_00185800,001858ec
+001f1be8,/System/Performance/Profile_PC1,00185800,FUN_00185800,00185944
+001f1c08,/Artist/Model_Viewer,00185800,FUN_00185800,00185978
+001f1c08,/Artist/Model_Viewer,00185800,FUN_00185800,00185a30
+001f1c20,/Artist/Model_Viewer/Fog,00185800,FUN_00185800,00185980
+001f1c40,/System/Resource,00185800,FUN_00185800,001859ac
+001f1c40,/System/Resource,00185800,FUN_00185800,00185a20
+001f1c58,/System/Resource/Fonts,00185800,FUN_00185800,001859b8
+001f1c70,/System/Resource/%s,00185800,FUN_00185800,001859f4
+001f1c88,Weird cause = %d in GSHandler,001870f0,FUN_001870f0,00187120
+001f98e8,"error: sceSifBindRpc in %s, at line %d
+",001a8160,FUN_001a8160,001a8230
+001f98e8,"error: sceSifBindRpc in %s, at line %d
+",001a8160,FUN_001a8160,001a82a8
+001f9910,989snd.c,001a8160,FUN_001a8160,001a8234
+001f9910,989snd.c,001a8160,FUN_001a8160,001a82ac
+001f9920,"snd_BankLoad: Load already in progress!
+",001a8678,FUN_001a8678,001a86b0
+001f9920,"snd_BankLoad: Load already in progress!
+",001a8af0,FUN_001a8af0,001a8b28
+001f9950,"989snd.c: RPC collision!
+",001a8678,FUN_001a8678,001a86fc
+001f9950,"989snd.c: RPC collision!
+",001a8888,FUN_001a8888,001a891c
+001f9950,"989snd.c: RPC collision!
+",001a89b8,FUN_001a89b8,001a8a74
+001f9950,"989snd.c: RPC collision!
+",001a8af0,FUN_001a8af0,001a8b74
+001f9950,"989snd.c: RPC collision!
+",001a8d00,FUN_001a8d00,001a8d94
+001f9950,"989snd.c: RPC collision!
+",001a8e30,FUN_001a8e30,001a8ed4
+001f9950,"989snd.c: RPC collision!
+",001a9958,FUN_001a9958,001a99ec
+001f9950,"989snd.c: RPC collision!
+",001a9ae8,FUN_001a9ae8,001a9b7c
+001f9950,"989snd.c: RPC collision!
+",001a9da0,FUN_001a9da0,001a9e04
+001f9970,"snd_BankLoad_CB: Load already in progress!
+",001a87a8,FUN_001a87a8,001a8860
+001f9970,"snd_BankLoad_CB: Load already in progress!
+",001a8c20,FUN_001a8c20,001a8cd8
+001f99a0,"snd_BankLoadByLoc: Load already in progress!
+",001a8888,FUN_001a8888,001a88bc
+001f99a0,"snd_BankLoadByLoc: Load already in progress!
+",001a89b8,FUN_001a89b8,001a89fc
+001f99a0,"snd_BankLoadByLoc: Load already in progress!
+",001a8d00,FUN_001a8d00,001a8d34
+001f99a0,"snd_BankLoadByLoc: Load already in progress!
+",001a8e30,FUN_001a8e30,001a8e6c
+001f99d0,"snd_BankLoadByLoc: CD BUSY!
+",001a8888,FUN_001a8888,001a88d8
+001f99d0,"snd_BankLoadByLoc: CD BUSY!
+",001a89b8,FUN_001a89b8,001a8a24
+001f99d0,"snd_BankLoadByLoc: CD BUSY!
+",001a8d00,FUN_001a8d00,001a8d50
+001f99d0,"snd_BankLoadByLoc: CD BUSY!
+",001a8e30,FUN_001a8e30,001a8e94
+001f99f0,"snd_SendIOPCommandNoWait: BUFFER %d FULL(%d)! Sound stalled waiting for IOP comands to finish!
+",001a9ae8,FUN_001a9ae8,001a9c40
+001f9a50,"snd_SendIOPCommandNoWait: continueing (%d).
+",001a9ae8,FUN_001a9ae8,001a9c84
+001f9a80,"sceGsDefDispEnv:Not support displaymode for %d!!
+",001aad98,FUN_001aad98,001aafdc
+001f9ab8,"sceGsPutDrawEnv: DMA Ch.2 does not terminate
+",001ab2f8,FUN_001ab2f8,001ab3a0
+001f9ae8,"sceGsSyncPath: DMA Ch.1 does not terminate
+",001ab770,FUN_001ab770,001ab8d4
+001f9b18,	<D1_CHCR=%08x:,001ab770,FUN_001ab770,001ab918
+001f9b28,D1_TADR=%08x:,001ab770,FUN_001ab770,001ab930
+001f9b38,D1_MADR=%08x:,001ab770,FUN_001ab770,001ab948
+001f9b48,"D1_QWC=%08x>
+",001ab770,FUN_001ab770,001ab960
+001f9b58,	<D2_CHCR=%08x:,001ab770,FUN_001ab770,001ab978
+001f9b68,D2_TADR=%08x:,001ab770,FUN_001ab770,001ab990
+001f9b78,D2_MADR=%08x:,001ab770,FUN_001ab770,001ab9a8
+001f9b88,"D2_QWC=%08x>
+",001ab770,FUN_001ab770,001ab9c0
+001f9b98,	<VIF1_STAT=%08x:,001ab770,FUN_001ab770,001ab9d8
+001f9bb0,"GIF_STAT=%08x>
+",001ab770,FUN_001ab770,001ab9f0
+001f9bc8,"sceGsSyncPath: DMA Ch.2 does not terminate
+",001ab770,FUN_001ab770,001ab8e0
+001f9bf8,"sceGsSyncPath: VIF1 does not terminate
+",001ab770,FUN_001ab770,001ab8ec
+001f9c28,"sceGsSyncPath: VU1 does not terminate
+",001ab770,FUN_001ab770,001ab8f8
+001f9c50,"sceGsSyncPath: GIF does not terminate
+",001ab770,FUN_001ab770,001ab900
+001f9c78,"libdma: sync timeout
+",001ac0c0,FUN_001ac0c0,001ac104
+001f9c78,"libdma: sync timeout
+",001ac198,FUN_001ac198,001ac1e4
+001f9c78,"libdma: sync timeout
+",001ac280,FUN_001ac280,001ac2cc
+001f9c78,"libdma: sync timeout
+",001ac368,FUN_001ac368,001ac3a4
+001f9c78,"libdma: sync timeout
+",001ac430,FUN_001ac430,001ac47c
+001f9c78,"libdma: sync timeout
+",001ac520,FUN_001ac520,001ac56c
+001f9c78,"libdma: sync timeout
+",001ac6e8,FUN_001ac6e8,001ac74c
+001f9cb8,"DSyncN: not installed yet. sorry
+",001ac7b8,FUN_001ac7b8,001ac7c8
+001f9d10,"DCallback: not installed yet. sorry
+",001ac830,FUN_001ac830,001ac840
+001f9d38,"libpad: sceSifSetDma faild
+",001ac858,FUN_001ac858,001ac8c8
+001f9d38,"libpad: sceSifSetDma faild
+",001ac858,FUN_001ac858,001ac940
+001f9d80,libpad: Module version mismatch ,001ac988,FUN_001ac988,001aca80
+001f9da8,"[libpad.a = %d.%d, padman.irx = %d.%d]
+",001ac988,FUN_001ac988,001aca8c
+001f9dd0,"libpad: buffer addr is not 64 byte align. %08x
+",001acbe8,FUN_001acbe8,001acc40
+001f9e00,"libpad: pad port is already open [%d][%d]
+",001acbe8,FUN_001acbe8,001acc90
+001f9e90,"sceCdCbfunc= %d sceCdCbfunc_num= %d
+",001ae058,FUN_001ae058,001ae0d0
+001f9eb8,"Libcdvd bind err PowerOffCB
+",001ae4c0,FUN_001ae4c0,001ae56c
+001f9ed8,"Libcdvd bind err CdSearchFile
+",001ae608,FUN_001ae608,001ae708
+001f9ef8,"ee call cmd search %s
+",001ae608,FUN_001ae608,001ae7c8
+001f9f10,"search name %s
+",001ae608,FUN_001ae608,001ae874
+001f9f20,"search size %d
+",001ae608,FUN_001ae608,001ae88c
+001f9f30,"search loc lbn %d
+",001ae608,FUN_001ae608,001ae8a4
+001f9f48,"Ncmd fail sema cur_cmd:%d keep_cmd:%d
+",001ae8f8,FUN_001ae8f8,001ae944
+001f9f70,"Libcdvd bind err N CMD
+",001ae8f8,FUN_001ae8f8,001aea14
+001f9f88,"call CdReadChain cmd 0
+",001aeb30,FUN_001aeb30,001aeb98
+001f9fa0,"call CdReadChain cmd 1
+",001aeb30,FUN_001aeb30,001aecb4
+001f9fb8,"sceSifWriteBackDCache addr= 0x%08x size= %d
+",001aeb30,FUN_001aeb30,001aed04
+001f9fe8,"call CdReadChain cmd 2
+",001aeb30,FUN_001aeb30,001aed58
+001fa000,"cdread end
+",001aeb30,FUN_001aeb30,001aede0
+001fa000,"cdread end
+",001aee18,FUN_001aee18,001aefb0
+001fa000,"cdread end
+",001aefe0,FUN_001aefe0,001af0f8
+001fa000,"cdread end
+",001b0b10,FUN_001b0b10,001b0c28
+001fa010,"call cdread cmd
+",001aee18,FUN_001aee18,001aef34
+001fa028,"N cmd wait
+",001af690,FUN_001af690,001af6b8
+001fa038,"S cmd wait
+",001af730,FUN_001af730,001af754
+001fa048,"Scmd fail sema cur_cmd:%d keep_cmd:%d
+",001af7a0,FUN_001af7a0,001af7ec
+001fa070,"Libcdvd bind err S cmd
+",001af7a0,FUN_001af7a0,001af8bc
+001fa088,"Libcdvd bind err %d CD_Init %d
+",001af910,FUN_001af910,001afa10
+001fa0a8,"Libcdvd Exit
+",001af910,FUN_001af910,001afb84
+001fa0b8,"DiskReady 0
+",001afbf8,FUN_001afbf8,001afc38
+001fa0c8,"Libcdvd bind err CdDiskReady
+",001afbf8,FUN_001afbf8,001afce8
+001fa0e8,"DiskReady ended
+",001afbf8,FUN_001afbf8,001afda8
+001fa100,"status called
+",001aff40,FUN_001aff40,001affe0
+001fa110,"Libcdvd call Clock read 1
+",001b03d0,FUN_001b03d0,001b0414
+001fa130,"Libcdvd call Clock read 2
+",001b03d0,FUN_001b03d0,001b0490
+001fa150,"Apply_N_Cmd 0
+",001b04c8,FUN_001b04c8,001b0534
+001fa160,"Libcdvd bind err N cmd
+",001b04c8,FUN_001b04c8,001b05b8
+001fa178,"Apply_N_Cmd 1
+",001b04c8,FUN_001b04c8,001b0630
+001fa188,"Apply_N_Cmd 2
+",001b04c8,FUN_001b04c8,001b0684
+001fa198,"sceCdStRead call read size= %d mode= %d
+",001b08b0,FUN_001b08b0,001b0904
+001fa1c8,"sceCdStRead BLK Read cur_size= %d read_size= %d req_size= %d err 0x%x
+",001b08b0,FUN_001b08b0,001b0990
+001fa210,"sceCdStRead BLK Read Ended
+",001b08b0,FUN_001b08b0,001b09b8
+001fa278,"call cdreadstm call
+",001b0b10,FUN_001b0b10,001b0b74
+001fa290,"call cdreadstm cmd
+",001b0b10,FUN_001b0b10,001b0bbc
+001fa2a8,"bind error libmc 
+",001b0c70,FUN_001b0c70,001b0cf0
+001fa2c0,"libmc: too old release of mcserv.irx
+",001b0c70,FUN_001b0c70,001b0d70
+001fa2e8,"libmc: too old release of mcman.irx
+",001b0c70,FUN_001b0c70,001b0d94
+001fa310,"pack_header_field_flag needs to be '0' in PS
+",001b26a8,FUN_001b26a8,001b2a08
+001fa340,The size of work area is too small,001b2cd8,FUN_001b2cd8,001b2eec
+001fa368,work area size is too small,001b32b8,FUN_001b32b8,001b330c
+001fa388,image buffer needs to be aligned to 64byte boundary(0x%08x),001b3338,FUN_001b3338,001b3380
+001fa3e8,the second field is missing,001b3800,FUN_001b3800,001b3824
+001fa408,"[MPEG ERROR]%s
+",001b39a8,FUN_001b39a8,001b39b4
+001fa418,vertical size > 2800,001b3b38,FUN_001b3b38,001b3bac
+001fa430,_chroma_format needs to be 1: 420,001b4180,FUN_001b4180,001b41f0
+001fa458,Unsupported profile/level,001b4180,FUN_001b4180,001b4268
+001fa530,Invalid modion type -- ignored(%d),001b43f0,FUN_001b43f0,001b44a4
+001fa558,(a) invalid motion_type(%d)-0,001b4728,FUN_001b4728,001b4984
+001fa578,(b) invalid motion_type(%d)-1,001b4728,FUN_001b4728,001b4bc8
+001fa598,(c) invalid motion_type(%d)-2,001b4728,FUN_001b4728,001b4da4
+001fa5b8,intra && skip MB,001b51f8,FUN_001b51f8,001b52c4
+001fa5d0,Error code detected(BDEC),001b6180,FUN_001b6180,001b62b0
+001fa5f0,Invalid macroblock_address_increment code(0x%08x),001b6528,FUN_001b6528,001b65cc
+001fa628,= Skip to the next picture =,001b6638,FUN_001b6638,001b6730
+001fa648,slice_start_code(0x%08x) out of range,001b6760,FUN_001b6760,001b67bc
+001fa670,_sliceA0(): error happens,001b6760,FUN_001b6760,001b67f8
+001fa690,Too many macroblocks in picture,001b6888,FUN_001b6888,001b6988
+001fa6b0,skiped macroblock in I picure is not allowed,001b6a88,FUN_001b6a88,001b6b28
+001fa6e0,Invalid macroblock_type code: 0,001b6b58,FUN_001b6b58,001b6be4
+001fa758,odd number of field pictures,001b84c0,FUN_001b84c0,001b8500
+001fa778,unknown picture sutructure,001b84c0,FUN_001b84c0,001b8568
+001fa798,"Too small buffer size for %dx%d picture
+",001b8a38,FUN_001b8a38,001b8aac
+001fa7c8,"CSC handler error
+",001b9310,FUN_001b9310,001b9460
+001fa7e0,sqrt,001b9f70,FUN_001b9f70,001b9fdc
+001fa7f0,asinf,001ba080,FUN_001ba080,001ba0e4
+001fa7f8,atan2f,001ba180,FUN_001ba180,001ba220
+001faca8,"error 
+",001bc980,FUN_001bc980,001bc9c8
+001facb0,"Can't start thread for streaming.
+",001bccc8,FUN_001bccc8,001bcd84
+001fb0d0,                0000000000000000Inf,001c5078,FUN_001c5078,001c64a0
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c5b4c
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c5ba0
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c5c14
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c5c68
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c5dcc
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c5e1c
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c5e28
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c5f0c
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c5f5c
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c5f68
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c605c
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c60ac
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c60b8
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c62fc
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c634c
+001fb0e0,0000000000000000Inf,001c5078,FUN_001c5078,001c6358
+001fb2e0,Infinity,001c6c00,FUN_001c6c00,001c6cf0
+001fb4b0,"TTY: packet size larger than expect
+",001caf88,FUN_001caf88,001caff0
+001fb4d8,TTY: receive error,001caf88,FUN_001caf88,001cb020
+001fb4f0,"TTY: send err %d
+",001caf88,FUN_001caf88,001cb0bc
+001fb508,"TTY: err ti->wlen=%08x
+",001caf88,FUN_001caf88,001cb0fc
+001fb520,0.%d,001cb678,FUN_001cb678,001cb78c
+001fb528,e+%d,001cb678,FUN_001cb678,001cb7a8
+001fb690,rom0:UDNL ,001ceeb0,FUN_001ceeb0,001ceed0
+001fb690,rom0:UDNL ,001ceeb0,FUN_001ceeb0,001cef34
+001fb690,rom0:UDNL ,001ceeb0,FUN_001ceeb0,001cef40
+001fb6a0,"too long parameter '%s'
+",001ceeb0,FUN_001ceeb0,001cef18
+001fb6c0,"## internel error in libkernl.a!
+",001cefb0,FUN_001cefb0,001cf024
+001fc0b0,StartPosition,00100da8,FUN_00100da8,00100dc4
+001fc0c8,Radius,00100e98,FUN_00100e98,00100eb8
+001fc0d8,SpeedMin,00100e98,FUN_00100e98,00100f98
+001fc0e8,SpeedMax,00100e98,FUN_00100e98,00101000
+001fc0f8,Respawn,00100e98,FUN_00100e98,00101068
+001fc100,RespawnAhead,00100e98,FUN_00100e98,001010d0
+001fc110,BestPath,00100e98,FUN_00100e98,00101138
+001fc120,SafePath,00100e98,FUN_00100e98,001011a0
+001fc130,StuntPath,00100e98,FUN_00100e98,00101208
+001fc140,Stunt,00100e98,FUN_00100e98,00101270
+001fc148,JumpBoost,00100e98,FUN_00100e98,001012d8
+001fc158,Boost,00100e98,FUN_00100e98,00101340
+001fc160,Rescue,00100e98,FUN_00100e98,001013a8
+001fc168,%02d:%02d.%02d,0010a090,FUN_0010a090,0010a278
+001fc168,%02d:%02d.%02d,00124cc8,FUN_00124cc8,00124e84
+001fc168,%02d:%02d.%02d,00124cc8,FUN_00124cc8,00124f90
+001fc168,%02d:%02d.%02d,00124cc8,FUN_00124cc8,001253e8
+001fc168,%02d:%02d.%02d,00124cc8,FUN_00124cc8,001254f4
+001fc168,%02d:%02d.%02d,00126b2c,FUN_00126b2c,00126e20
+001fc188,AITemplates,00102168,FUN_00102168,0010218c
+001fc198,%s/----,001021dc,FUN_001021dc,00102224
+001fc198,%s/----,0010227c,FUN_0010227c,001022e0
+001fc198,%s/----,0010291c,FUN_0010291c,001029ac
+001fc198,%s/----,00104a3c,FUN_00104a3c,00104b34
+001fc198,%s/----,00104a3c,FUN_00104a3c,00105018
+001fc198,%s/----,00105ce4,FUN_00105ce4,00105d2c
+001fc198,%s/----,00106054,FUN_00106054,001060a0
+001fc198,%s/----,0010637c,FUN_0010637c,001063e8
+001fc198,%s/----,001065fc,FUN_001065fc,00106660
+001fc198,%s/----,00106de4,FUN_00106de4,00106ea4
+001fc198,%s/----,0011d238,FUN_0011d238,0011d5a0
+001fc198,%s/----,00120f14,FUN_00120f14,00120f68
+001fc198,%s/----,00129a80,FUN_00129a80,00129b14
+001fc198,%s/----,0012f4cc,FUN_0012f4cc,0012f50c
+001fc1a0,Short Path,0010227c,FUN_0010227c,00102300
+001fc1b0,Long Path,0010227c,FUN_0010227c,0010232c
+001fc1c0,Random Path,0010227c,FUN_0010227c,00102350
+001fc1d0,Best Path,0010227c,FUN_0010227c,00102374
+001fc1e0,Safe Path,0010227c,FUN_0010227c,00102398
+001fc1f0,Stunt Path,0010227c,FUN_0010227c,001023d4
+001fc200,Avoid Bikes,0010227c,FUN_0010227c,001023f0
+001fc210,Attack Bikes,0010227c,FUN_0010227c,00102414
+001fc220,Ignore Bikes,0010227c,FUN_0010227c,00102450
+001fc230,Look Ahead Dist,0010227c,FUN_0010227c,001024e8
+001fc240,Aim Factor,0010227c,FUN_0010227c,00102534
+001fc250,Steering Factor,0010227c,FUN_0010227c,00102558
+001fc260,FOV Radius,0010227c,FUN_0010227c,001025b4
+001fc280,BikeTemplate%d,0010284c,FUN_0010284c,0010287c
+001fc290,%s/.PROCESS,0010291c,FUN_0010291c,001029d0
+001fc290,%s/.PROCESS,00106110,FUN_00106110,00106144
+001fc290,%s/.PROCESS,0010637c,FUN_0010637c,001063b0
+001fc2a0,BikeType,0010291c,FUN_0010291c,001029f8
+001fc2b0,BikeSoundType,0010291c,FUN_0010291c,00102a38
+001fc2c0,Mass,0010291c,FUN_0010291c,00102aa4
+001fc2c8,DragCoefficient,0010291c,FUN_0010291c,00102af8
+001fc2d8,SlipCount,0010291c,FUN_0010291c,00102b1c
+001fc2e8,EaseInSkid,0010291c,FUN_0010291c,00102bd8
+001fc2f8,EaseOutSkid,0010291c,FUN_0010291c,00102c00
+001fc308,NoSlipCount,0010291c,FUN_0010291c,00102c24
+001fc318,TopSpeedNormal,0010291c,FUN_0010291c,00102d44
+001fc328,MidPointSpeed,0010291c,FUN_0010291c,00102d80
+001fc338,TurningMidPoint,0010291c,FUN_0010291c,00102dcc
+001fc348,TurningLowSpeed,0010291c,FUN_0010291c,00102df4
+001fc358,PitchBoost,0010291c,FUN_0010291c,00102f4c
+001fc368,BrakeFactor,0010291c,FUN_0010291c,00102f80
+001fc378,Boost_Capacity,0010291c,FUN_0010291c,00102fa4
+001fc388,TopSpeed_Boost,0010291c,FUN_0010291c,00102fc8
+001fc398,HP_Boost,0010291c,FUN_0010291c,00103010
+001fc3a8,AirStunt1Length,0010291c,FUN_0010291c,00103274
+001fc3b8,AirStunt2Length,0010291c,FUN_0010291c,00103298
+001fc3c8,AirStunt3Length,0010291c,FUN_0010291c,001032bc
+001fc3d8,AirStunt4Length,0010291c,FUN_0010291c,001032e0
+001fc3e8,AirStunt1Value,0010291c,FUN_0010291c,0010349c
+001fc3f8,AirStunt2Value,0010291c,FUN_0010291c,001034c4
+001fc408,AirStunt3Value,0010291c,FUN_0010291c,001034ec
+001fc418,AirStunt4Value,0010291c,FUN_0010291c,00103514
+001fc428,Stunt Combo x 2,0010291c,FUN_0010291c,001035e4
+001fc438,Stunt Combo x 3,0010291c,FUN_0010291c,00103608
+001fc448,Stunt Combo x 4,0010291c,FUN_0010291c,0010362c
+001fc458,Stunt Combo x 5,0010291c,FUN_0010291c,00103650
+001fc468,Stunt Combo x 6,0010291c,FUN_0010291c,00103674
+001fc478,Stunt Combo x 7,0010291c,FUN_0010291c,00103698
+001fc488,Stunt Combo x 8,0010291c,FUN_0010291c,001036d4
+001fc498,G1_Hp_Start,0010291c,FUN_0010291c,0010376c
+001fc4a8,G1_Vel_Start,0010291c,FUN_0010291c,00103790
+001fc4b8,G1_Hp1,0010291c,FUN_0010291c,001037b4
+001fc4c0,G1_Hp2,0010291c,FUN_0010291c,001037d8
+001fc4c8,G1_Vel_End,0010291c,FUN_0010291c,00103814
+001fc4d8,G2_Vel_Start,0010291c,FUN_0010291c,00103830
+001fc4e8,G2_Hp1,0010291c,FUN_0010291c,00103854
+001fc4f0,G2_Hp2,0010291c,FUN_0010291c,00103878
+001fc4f8,G2_Vel_End,0010291c,FUN_0010291c,001038b4
+001fc508,G3_Vel_Start,0010291c,FUN_0010291c,001038d0
+001fc518,G3_Hp1,0010291c,FUN_0010291c,001038f4
+001fc520,G3_Hp2,0010291c,FUN_0010291c,00103918
+001fc528,G3_Vel_End,0010291c,FUN_0010291c,00103954
+001fc538,G4_Vel_Start,0010291c,FUN_0010291c,00103970
+001fc548,G4_Hp1,0010291c,FUN_0010291c,00103994
+001fc550,G4_Hp2,0010291c,FUN_0010291c,001039b8
+001fc558,G4_Vel_End,0010291c,FUN_0010291c,001039f4
+001fc568,G5_Vel_Start,0010291c,FUN_0010291c,00103a10
+001fc578,G5_Hp1,0010291c,FUN_0010291c,00103a34
+001fc580,G5_Hp2,0010291c,FUN_0010291c,00103a58
+001fc588,G5_Vel_End,0010291c,FUN_0010291c,00103a7c
+001fc598,G5_Hp_End,0010291c,FUN_0010291c,00103ab8
+001fc5a8,RevGear_Vel0,0010291c,FUN_0010291c,00103ad4
+001fc5b8,RevGear_Hp0,0010291c,FUN_0010291c,00103af8
+001fc5c8,RevGear_Vel1,0010291c,FUN_0010291c,00103b1c
+001fc5d8,RevGear_Hp1,0010291c,FUN_0010291c,00103b40
+001fc5e8,RevGear_Vel2,0010291c,FUN_0010291c,00103b64
+001fc5f8,RevGear_Hp2,0010291c,FUN_0010291c,00103b88
+001fc608,RevGear_Vel3,0010291c,FUN_0010291c,00103bac
+001fc618,RevGear_Hp3,0010291c,FUN_0010291c,00103be8
+001fc628,ArrowOffset X,0010291c,FUN_0010291c,00103c14
+001fc638,ArrowOffset Y,0010291c,FUN_0010291c,00103c40
+001fc648,ArrowOffset Z,0010291c,FUN_0010291c,00103c7c
+001fc658,Bike Width,0010291c,FUN_0010291c,00104270
+001fc668,Bike Height,0010291c,FUN_0010291c,00104294
+001fc678,Shadow Width,0010291c,FUN_0010291c,001042bc
+001fc698,DCTemplate%d,00104944,FUN_00104944,00104980
+001fc6a8,DCam_%d.txt,00104944,FUN_00104944,0010499c
+001fc6b8,CamTemplate%d,00104944,FUN_00104944,001049cc
+001fc6c8,Cam_%d.txt,00104944,FUN_00104944,001049e8
+001fc6d8,%s/SplitH,00104a3c,FUN_00104a3c,00104ae0
+001fc6e8,%s/SplitV,00104a3c,FUN_00104a3c,00104b00
+001fc6f8,Mode,00104a3c,FUN_00104a3c,00104bb8
+001fc700,Cut Scene,00104a3c,FUN_00104a3c,00104c04
+001fc710,Horizontal FOV,00104a3c,FUN_00104a3c,00104c20
+001fc720,Depth of Field,00104a3c,FUN_00104a3c,00104c80
+001fc730, Z Dist 1,00104a3c,FUN_00104a3c,00104c9c
+001fc740, Z Dist 2,00104a3c,FUN_00104a3c,00104cd4
+001fc750, Alpha Value 1,00104a3c,FUN_00104a3c,00104cf8
+001fc760, Alpha Value 2,00104a3c,FUN_00104a3c,00104d38
+001fc770, Focus Zone,00104a3c,FUN_00104a3c,00104d60
+001fc780, Filter Size X,00104a3c,FUN_00104a3c,00104d8c
+001fc790, Filter Size Y,00104a3c,FUN_00104a3c,00104dc0
+001fc7a0,X_Distance,00104a3c,FUN_00104a3c,0010502c
+001fc7b0,Z_Distance,00104a3c,FUN_00104a3c,001050bc
+001fc7c0,X_DeadDistance,00104a3c,FUN_00104a3c,001052bc
+001fc7d0,Y_DeadDistance,00104a3c,FUN_00104a3c,001052ec
+001fc7e0,Z_DeadDistance,00104a3c,FUN_00104a3c,0010531c
+001fc7f0,X_TargetOffset,00104a3c,FUN_00104a3c,0010535c
+001fc800,Y_TargetOffset,00104a3c,FUN_00104a3c,0010538c
+001fc810,Z_TargetOffset,00104a3c,FUN_00104a3c,001053bc
+001fc820,DampingInTheAir,00104a3c,FUN_00104a3c,00105644
+001fc830,DampingSkidding,00104a3c,FUN_00104a3c,00105674
+001fc840,DampingOnGround,00104a3c,FUN_00104a3c,001056a4
+001fc850,BankingFactor,00104a3c,FUN_00104a3c,00105764
+001fc860,WobbleAmplitude,00104a3c,FUN_00104a3c,001057a4
+001fc870,WobbleFrequency,00104a3c,FUN_00104a3c,001057e8
+001fc880,WobbleDuration,00104a3c,FUN_00104a3c,00105804
+001fc8a0,Contenders,00105c70,FUN_00105c70,00105c94
+001fc8b0,Bike Template,00105d84,FUN_00105d84,00105db8
+001fc8c0,Bike Skin,00105d84,FUN_00105d84,00105e04
+001fc8d0,Name,00105d84,FUN_00105d84,00105e2c
+001fc8d8,NOBODY,00105d84,FUN_00105d84,00105e44
+001fc8d8,NOBODY,00105d84,FUN_00105d84,00105e48
+001fc908,LevelSettings,00105fe0,FUN_00105fe0,00106004
+001fc918,Daytona Type,00106110,FUN_00106110,00106184
+001fc928, Behind Offset2,00106110,FUN_00106110,001061a8
+001fc938, Behind Value2,00106110,FUN_00106110,001061d8
+001fc948, Behind Offset1,00106110,FUN_00106110,001061fc
+001fc958, Behind Value1,00106110,FUN_00106110,00106220
+001fc968, Offset0,00106110,FUN_00106110,00106244
+001fc978, Value0,00106110,FUN_00106110,00106268
+001fc980, Ahead Offset1,00106110,FUN_00106110,0010628c
+001fc990, Ahead Value1,00106110,FUN_00106110,001062b0
+001fc9a0, Ahead Offset2,00106110,FUN_00106110,001062d4
+001fc9b0, Ahead Value2,00106110,FUN_00106110,00106308
+001fc9c0,%s/Contenders,001065fc,FUN_001065fc,00106680
+001fc9d0,Air Stunt Delay,001065fc,FUN_001065fc,001067dc
+001fc9e0,%s/Daytona2P,001065fc,FUN_001065fc,00106868
+001fca00,Skidmarks,00106de4,FUN_00106de4,00106ec4
+001fcaf0,%s/%s,00106de4,FUN_00106de4,00107094
+001fcaf0,%s/%s,00106de4,FUN_00106de4,00107270
+001fcaf0,%s/%s,00106de4,FUN_00106de4,00107304
+001fcaf0,%s/%s,00106de4,FUN_00106de4,001073b8
+001fcaf0,%s/%s,0011d238,FUN_0011d238,0011d8a8
+001fcaf8,%s_Sound___NONE,00106de4,FUN_00106de4,001073a4
+001fcea0,Race_Place1,001075f0,FUN_001075f0,0010766c
+001fceb0,Race_Place2,001075f0,FUN_001075f0,00107674
+001fcec0,Race_Place3,001075f0,FUN_001075f0,0010767c
+001fced0,Race_Place4,001075f0,FUN_001075f0,0010761c
+001fcee0,Race_Place5,001075f0,FUN_001075f0,00107624
+001fcef0,Race_Place6,001075f0,FUN_001075f0,0010762c
+001fcf00,Race_Place7,001075f0,FUN_001075f0,00107684
+001fcf10,Race_Place8,001075f0,FUN_001075f0,001076bc
+001fcf20,Race_Place9,001075f0,FUN_001075f0,001076dc
+001fcf30,Race_Place10,001075f0,FUN_001075f0,001076e4
+001fcf40,Race_Place11,001075f0,FUN_001075f0,001076ec
+001fcf50,Race_Place12,001075f0,FUN_001075f0,0010771c
+001fcf60,RetriesLeft,001075f0,FUN_001075f0,00107724
+001fcf70,Season_Place1,001075f0,FUN_001075f0,00107854
+001fcf80,Season_Place2,001075f0,FUN_001075f0,0010781c
+001fcf90,Season_Place3,001075f0,FUN_001075f0,00107864
+001fcfa0,Season_Place4,001075f0,FUN_001075f0,0010786c
+001fcfb0,Season_Place5,001075f0,FUN_001075f0,00107874
+001fcfc0,Season_Place6,001075f0,FUN_001075f0,0010787c
+001fcfd0,Season_Place7,001075f0,FUN_001075f0,001079ac
+001fcfe0,Season_Place8,001075f0,FUN_001075f0,00107884
+001fcff0,Season_Place9,001075f0,FUN_001075f0,00107940
+001fd000,Season_Place10,001075f0,FUN_001075f0,00107910
+001fd010,Season_Place11,001075f0,FUN_001075f0,00107948
+001fd020,Season_Place12,001075f0,FUN_001075f0,00107950
+001fd030,Season_Points1,001075f0,FUN_001075f0,001079e0
+001fd040,Season_Points2,001075f0,FUN_001075f0,00107a9c
+001fd050,Season_Points3,001075f0,FUN_001075f0,00107960
+001fd060,Season_Points4,001075f0,FUN_001075f0,00107aac
+001fd070,Season_Points5,001075f0,FUN_001075f0,00107ac4
+001fd080,Season_Points6,001075f0,FUN_001075f0,001079b8
+001fd090,Season_Points7,001075f0,FUN_001075f0,001079c8
+001fd0a0,Season_Points8,001075f0,FUN_001075f0,00107b14
+001fd0b0,Season_Points9,001075f0,FUN_001075f0,00107ad4
+001fd0c0,Season_Points10,001075f0,FUN_001075f0,00107b9c
+001fd0d0,Season_Points11,001075f0,FUN_001075f0,00107a00
+001fd0e0,Season_Points12,001075f0,FUN_001075f0,00107a20
+001fd0f0,HUD1_Drafted,001075f0,FUN_001075f0,00107bb0
+001fd100,HUD1_Drafting,001075f0,FUN_001075f0,00107a30
+001fd110,HUD1_Finished,001075f0,FUN_001075f0,00107a48
+001fd120,HUD1_Gear,001075f0,FUN_001075f0,00107bdc
+001fd130,HUD1_KPH,001075f0,FUN_001075f0,00107a50
+001fd140,HUD1_Lap,001075f0,FUN_001075f0,00107c04
+001fd150,HUD1_Pos,001075f0,FUN_001075f0,00107b2c
+001fd160,HUD1_RPM,001075f0,FUN_001075f0,00107b34
+001fd170,HUD1_RaceTime,001075f0,FUN_001075f0,00107b44
+001fd180,HUD1_Stunt1,001075f0,FUN_001075f0,00107da0
+001fd190,HUD1_Stunt2,001075f0,FUN_001075f0,00107de0
+001fd1a0,HUD1_Stunt3,001075f0,FUN_001075f0,00107e80
+001fd1b0,HUD1_Stunt4,001075f0,FUN_001075f0,00107ef8
+001fd1c0,HUD1_Stunt5,001075f0,FUN_001075f0,00107fc0
+001fd1d0,HUD1_Stunt6,001075f0,FUN_001075f0,0010802c
+001fd1e0,HUD1_Stunt7,001075f0,FUN_001075f0,00108090
+001fd1f0,HUD1_Stunt8,001075f0,FUN_001075f0,001081e0
+001fd200,HUD1_NumCoins,001075f0,FUN_001075f0,001082b8
+001fd210,HUD1_PickupIcon,001075f0,FUN_001075f0,001082e0
+001fd220,HUD1_Turbo,001075f0,FUN_001075f0,0010834c
+001fd230,HUD1_SuperTurbo,001075f0,FUN_001075f0,00108360
+001fd240,HUD1_WrongWay,001075f0,FUN_001075f0,00108408
+001fd250,HUD1_ResetBike,001075f0,FUN_001075f0,0010842c
+001fd250,HUD1_ResetBike,0010a30c,FUN_0010a30c,0010a4f8
+001fd260,HUD2_Drafted,001075f0,FUN_001075f0,00108470
+001fd270,HUD2_Drafting,001075f0,FUN_001075f0,001084a8
+001fd280,HUD2_Finished,001075f0,FUN_001075f0,0010824c
+001fd290,HUD2_Gear,001075f0,FUN_001075f0,001082d0
+001fd2a0,HUD2_KPH,001075f0,FUN_001075f0,00108528
+001fd2b0,HUD2_Lap,001075f0,FUN_001075f0,0010839c
+001fd2c0,HUD2_Pos,001075f0,FUN_001075f0,00108654
+001fd2d0,HUD2_RPM,001075f0,FUN_001075f0,0010868c
+001fd2e0,HUD2_RaceTime,001075f0,FUN_001075f0,001086bc
+001fd2f0,HUD2_Stunt1,001075f0,FUN_001075f0,0010870c
+001fd300,HUD2_Stunt2,001075f0,FUN_001075f0,001087d4
+001fd310,HUD2_Stunt3,001075f0,FUN_001075f0,00108868
+001fd320,HUD2_Stunt4,001075f0,FUN_001075f0,0010895c
+001fd330,HUD2_Stunt5,001075f0,FUN_001075f0,001089cc
+001fd340,HUD2_Stunt6,001075f0,FUN_001075f0,00108a48
+001fd350,HUD2_Stunt7,001075f0,FUN_001075f0,00108b38
+001fd360,HUD2_Stunt8,001075f0,FUN_001075f0,00108bb0
+001fd370,HUD2_NumCoins,001075f0,FUN_001075f0,00108c50
+001fd380,HUD2_PickupIcon,001075f0,FUN_001075f0,00108cfc
+001fd390,HUD2_Turbo,001075f0,FUN_001075f0,00108d3c
+001fd3a0,HUD2_SuperTurbo,001075f0,FUN_001075f0,00108d68
+001fd3b0,HUD2_WrongWay,001075f0,FUN_001075f0,00108da0
+001fd3c0,HUD2_ResetBike,001075f0,FUN_001075f0,00108db8
+001fd3c0,HUD2_ResetBike,0010a30c,FUN_0010a30c,0010a520
+001fd3d0,HUD_Pause,001075f0,FUN_001075f0,00108e34
+001fd3d0,HUD_Pause,0010a30c,FUN_0010a30c,0010a338
+001fd3e0,HUD_Continue,001075f0,FUN_001075f0,00108ecc
+001fd3e0,HUD_Continue,0010a30c,FUN_0010a30c,0010a390
+001fd3f0,HUD_Quit,001075f0,FUN_001075f0,00108eec
+001fd3f0,HUD_Quit,0010a30c,FUN_0010a30c,0010a3b8
+001fd400,HUD_RaceStarted,001075f0,FUN_001075f0,00108f04
+001fd400,HUD_RaceStarted,0010a30c,FUN_0010a30c,0010a3e0
+001fd410,HUD_Replay,001075f0,FUN_001075f0,00108f3c
+001fd410,HUD_Replay,0010a30c,FUN_0010a30c,0010a408
+001fd420,HUD_Restart,001075f0,FUN_001075f0,00108fa4
+001fd420,HUD_Restart,0010a30c,FUN_0010a30c,0010a458
+001fd430,HUD_KPHorMPH,001075f0,FUN_001075f0,0010914c
+001fd430,HUD_KPHorMPH,0010a30c,FUN_0010a30c,0010a368
+001fd440,LoadingProgress,001075f0,FUN_001075f0,00109178
+001fd450,FlashDone,001075f0,FUN_001075f0,001091ac
+001fd450,FlashDone,0010a30c,FUN_0010a30c,0010a548
+001fd460,LoadingScreen,001075f0,FUN_001075f0,001091d4
+001fd470,Demo,001075f0,FUN_001075f0,0010927c
+001fd470,Demo,0010a30c,FUN_0010a30c,0010a598
+001fd478,Track,001075f0,FUN_001075f0,001092a8
+001fd478,Track,0010a30c,FUN_0010a30c,0010a958
+001fd480,RaceMode,001075f0,FUN_001075f0,001092d8
+001fd480,RaceMode,0010a30c,FUN_0010a30c,0010a980
+001fd490,Bike_P1,001075f0,FUN_001075f0,001092f4
+001fd490,Bike_P1,0010a30c,FUN_0010a30c,0010a9a8
+001fd498,Bike_P2,001075f0,FUN_001075f0,00109324
+001fd498,Bike_P2,0010a30c,FUN_0010a30c,0010a9d0
+001fd4a0,MusicVolume,001075f0,FUN_001075f0,0010941c
+001fd4a0,MusicVolume,0010a30c,FUN_0010a30c,0010a5c0
+001fd4b0,SoundVolume,001075f0,FUN_001075f0,0010943c
+001fd4b0,SoundVolume,0010a30c,FUN_0010a30c,0010a5e8
+001fd4c0,Vibration1,001075f0,FUN_001075f0,0010946c
+001fd4c0,Vibration1,0010a30c,FUN_0010a30c,0010a638
+001fd4d0,Vibration2,001075f0,FUN_001075f0,0010949c
+001fd4d0,Vibration2,0010a30c,FUN_0010a30c,0010a660
+001fd4e0,ScreenOffsetX,001075f0,FUN_001075f0,001094c4
+001fd4e0,ScreenOffsetX,0010a30c,FUN_0010a30c,0010a688
+001fd4f0,ScreenOffsetY,001075f0,FUN_001075f0,001094c8
+001fd4f0,ScreenOffsetY,0010a30c,FUN_0010a30c,0010a6b0
+001fd500,ControlStyle_P1,001075f0,FUN_001075f0,00109510
+001fd500,ControlStyle_P1,0010a30c,FUN_0010a30c,0010a6d8
+001fd510,ControlStyle_P2,001075f0,FUN_001075f0,00109550
+001fd510,ControlStyle_P2,0010a30c,FUN_0010a30c,0010a700
+001fd520,Pad1Status,001075f0,FUN_001075f0,00109564
+001fd530,Pad2Status,001075f0,FUN_001075f0,001095e8
+001fd540,SplitScreen,001075f0,FUN_001075f0,00109610
+001fd540,SplitScreen,0010a30c,FUN_0010a30c,0010a728
+001fd550,SoundSetting,001075f0,FUN_001075f0,00109628
+001fd550,SoundSetting,0010a30c,FUN_0010a30c,0010a610
+001fd560,VRAMClear,001075f0,FUN_001075f0,00109650
+001fd560,VRAMClear,0010a30c,FUN_0010a30c,0010aa48
+001fd570,RacerArrows,001075f0,FUN_001075f0,00109684
+001fd570,RacerArrows,0010a30c,FUN_0010a30c,0010aa70
+001fd580,MP_ActivePad,001075f0,FUN_001075f0,001097b0
+001fd590,MovieNumber,001075f0,FUN_001075f0,001097c4
+001fd590,MovieNumber,0010a30c,FUN_0010a30c,0010ab10
+001fd5a0,IsGyroOff,001075f0,FUN_001075f0,001097f8
+001fd5a0,IsGyroOff,0010a30c,FUN_0010a30c,0010ab38
+001fd5b0,InMovieScreen,001075f0,FUN_001075f0,00109824
+001fd5b0,InMovieScreen,0010a30c,FUN_0010a30c,0010ab60
+001fd5c0,Sound1,001075f0,FUN_001075f0,0010984c
+001fd5c0,Sound1,0010a30c,FUN_0010a30c,0010a750
+001fd5c8,Sound2,001075f0,FUN_001075f0,00109860
+001fd5c8,Sound2,0010a30c,FUN_0010a30c,0010a784
+001fd5d0,Sound3,001075f0,FUN_001075f0,00109890
+001fd5d0,Sound3,0010a30c,FUN_0010a30c,0010a7b8
+001fd5d8,Sound4,001075f0,FUN_001075f0,001098d0
+001fd5d8,Sound4,0010a30c,FUN_0010a30c,0010a7ec
+001fd5e0,Sound5,001075f0,FUN_001075f0,001098e4
+001fd5e0,Sound5,0010a30c,FUN_0010a30c,0010a820
+001fd5e8,Sound6,001075f0,FUN_001075f0,0010997c
+001fd5e8,Sound6,0010a30c,FUN_0010a30c,0010a854
+001fd5f0,Sound7,001075f0,FUN_001075f0,0010999c
+001fd5f0,Sound7,0010a30c,FUN_0010a30c,0010a888
+001fd5f8,Sound8,001075f0,FUN_001075f0,001099c4
+001fd5f8,Sound8,0010a30c,FUN_0010a30c,0010a8bc
+001fd600,Sound9,001075f0,FUN_001075f0,001099f0
+001fd600,Sound9,0010a30c,FUN_0010a30c,0010a8f0
+001fd608,Sound10,001075f0,FUN_001075f0,00109a18
+001fd608,Sound10,0010a30c,FUN_0010a30c,0010a924
+001fd610,Bike1Unlock,001075f0,FUN_001075f0,00109a48
+001fd620,Bike2Unlock,001075f0,FUN_001075f0,00109a7c
+001fd630,Bike3Unlock,001075f0,FUN_001075f0,00109aa8
+001fd640,Bike4Unlock,001075f0,FUN_001075f0,00109b44
+001fd650,Bike5Unlock,001075f0,FUN_001075f0,00109b6c
+001fd660,Bike6Unlock,001075f0,FUN_001075f0,00109b7c
+001fd670,Bike7Unlock,001075f0,FUN_001075f0,00109bcc
+001fd680,Bike8Unlock,001075f0,FUN_001075f0,00109bf8
+001fd690,Bike9Unlock,001075f0,FUN_001075f0,00109bfc
+001fd6a0,Bike10Unlock,001075f0,FUN_001075f0,00109c38
+001fd6b0,Bike11Unlock,001075f0,FUN_001075f0,00109c70
+001fd6c0,Bike12Unlock,001075f0,FUN_001075f0,00109c94
+001fd6d0,Bike13Unlock,001075f0,FUN_001075f0,00109d1c
+001fd6e0,Bike14Unlock,001075f0,FUN_001075f0,00109d3c
+001fd6f0,Bike15Unlock,001075f0,FUN_001075f0,00109d68
+001fd700,Bike16Unlock,001075f0,FUN_001075f0,00109d98
+001fd710,Bike17Unlock,001075f0,FUN_001075f0,00109dbc
+001fd720,Bike18Unlock,001075f0,FUN_001075f0,00109de4
+001fd730,Track5Unlock,001075f0,FUN_001075f0,00109e08
+001fd740,Track10Unlock,001075f0,FUN_001075f0,00109e20
+001fd750,Track15Unlock,001075f0,FUN_001075f0,00109ee8
+001fd760,Season_Unlocked,001075f0,FUN_001075f0,00109efc
+001fd770,Season_Selected,001075f0,FUN_001075f0,00109f38
+001fd770,Season_Selected,0010a30c,FUN_0010a30c,0010a9f8
+001fd780,UnlockedRider,001075f0,FUN_001075f0,00109f64
+001fd780,UnlockedRider,0010a30c,FUN_0010a30c,0010ab88
+001fd790,UnlockedTrack,001075f0,FUN_001075f0,00109f8c
+001fd790,UnlockedTrack,0010a30c,FUN_0010a30c,0010abb0
+001fd7a0,UnlockedSeason,001075f0,FUN_001075f0,00109fa0
+001fd7a0,UnlockedSeason,0010a30c,FUN_0010a30c,0010abd8
+001fd7b0,ArrayIndex,001075f0,FUN_001075f0,0010a024
+001fd7b0,ArrayIndex,0010a30c,FUN_0010a30c,0010aa20
+001fd7c0,FontThreshold,0010a30c,FUN_0010a30c,0010ac28
+001fd7d0,SND_,0010ad04,FUN_0010ad04,0010ad7c
+001fd7d0,SND_,0010ad04,FUN_0010ad04,0010ad80
+001fd7d8,MemCard_Format,0010afec,FUN_0010afec,0010b070
+001fd7e8,MemCard_Load,0010afec,FUN_0010afec,0010b0dc
+001fd7f8,MemCard_Save,0010afec,FUN_0010afec,0010b144
+001fd860,MDL_%s,0010b2a8,FUN_0010b2a8,0010b2fc
+001fd868,FLP_%s,0010b2a8,FUN_0010b2a8,0010b33c
+001fd870,PS2_,0010b2a8,FUN_0010b2a8,0010b3e4
+001fd888,MAT_trail1,0010b9d4,FUN_0010b9d4,0010bb04
+001fd888,MAT_trail1,0010d5b0,FUN_0010d5b0,0010d650
+001fd898,The_Viewport,0010b9d4,FUN_0010b9d4,0010bd74
+001fd898,The_Viewport,0011d238,FUN_0011d238,0011d39c
+001fd898,The_Viewport,001213a0,FUN_001213a0,001213d8
+001fd898,The_Viewport,001217dc,FUN_001217dc,00121818
+001fd898,The_Viewport,00122e00,FUN_00122e00,00122f2c
+001fd8a8,The_Viewport2,0010b9d4,FUN_0010b9d4,0010bd90
+001fd8a8,The_Viewport2,0011d238,FUN_0011d238,0011d408
+001fd8a8,The_Viewport2,001213a0,FUN_001213a0,001213e0
+001fd8a8,The_Viewport2,001217dc,FUN_001217dc,00121830
+001fd8a8,The_Viewport2,00122e00,FUN_00122e00,00122f64
+001fd8b8,MAT_skid2,0010cb10,FUN_0010cb10,0010cbb0
+001fd8e8,MDL_draftRing1,0011287c,FUN_0011287c,001129cc
+001fd8f8,MDL_burstRing,0011287c,FUN_0011287c,00112c0c
+001fd918,MAT_shadow%d,00113a84,FUN_00113a84,00113b10
+001fd928,SND_BOOST_LOOP,00113a84,FUN_00113a84,00113b48
+001fd938,SND_NOBOOST,00113a84,FUN_00113a84,00113b58
+001fd948,SND_SUPERBOOST,00113a84,FUN_00113a84,00113b68
+001fd958,SND_INFBOOST,00113a84,FUN_00113a84,00113b78
+001fd968,SND_BOOSTPAD_LO,00113a84,FUN_00113a84,00113b88
+001fd978,SND_BURSTATTACK,00113a84,FUN_00113a84,00113b98
+001fd988,SND_FASTSTUNTS,00113a84,FUN_00113a84,00113ba8
+001fd998,SND_DRAFTING,00113a84,FUN_00113a84,00113bb8
+001fd9a8,SND_SYPHON,00113a84,FUN_00113a84,00113bc8
+001fd9b8,SND_BIKEBUMP,00113a84,FUN_00113a84,00113bd8
+001fd9c8,SND_GRUNT_M,00113a84,FUN_00113a84,00113bec
+001fd9d8,SND_GRUNT_F,00113a84,FUN_00113a84,00113bf4
+001fd9e8,SND_IMPACTWALL,00113a84,FUN_00113a84,00113c0c
+001fd9f8,SND_V_DRAFTINGA,00113a84,FUN_00113a84,00113c1c
+001fda08,SND_BOOSTPAD_SH,00113a84,FUN_00113a84,00113c2c
+001fda18,SND_PICKUP,00113a84,FUN_00113a84,00113c3c
+001fda28,SND_PICKUPSUPER,00113a84,FUN_00113a84,00113c4c
+001fda38,SND_BACKONTRACK,00113a84,FUN_00113a84,00113c5c
+001fda48,SND_DEATH_M,00113a84,FUN_00113a84,00113c70
+001fda48,SND_DEATH_M,00113a84,FUN_00113a84,00113c94
+001fda58,SND_DEATH_F,00113a84,FUN_00113a84,00113c78
+001fda58,SND_DEATH_F,00113a84,FUN_00113a84,00113c9c
+001fda68,SND_BURSTATKZAP,00113a84,FUN_00113a84,00113cc4
+001fda78,PTC_stuntShape,00113dfc,FUN_00113dfc,00113e58
+001fda88,PTC_syphonShape,00113dfc,FUN_00113dfc,00113e80
+001fdb20,%s/GameObjects,0011d238,FUN_0011d238,0011d5b0
+001fdb68,DemoX,00120f14,FUN_00120f14,00120f74
+001fdb70,DemoY,00120f14,FUN_00120f14,00120f98
+001fdb78,DemoZ,00120f14,FUN_00120f14,00120fc4
+001fdb80,MDL_pPlane1,00120ff0,FUN_00120ff0,00121154
+001fdb90,CAM_defCamera,00120ff0,FUN_00120ff0,00121264
+001fdb90,CAM_defCamera,001260f8,FUN_001260f8,0012617c
+001fdba8,FarClip,00121740,FUN_00121740,0012177c
+001fdbf0,path1,00122e00,FUN_00122e00,00122f74
+001fdc00,goReplayMode,00122e00,FUN_00122e00,00123200
+001fdc10,goDemoLogo,00122e00,FUN_00122e00,001232e8
+001fdc20,Reverse,00124cc8,FUN_00124cc8,00124f58
+001fdc20,Reverse,00124cc8,FUN_00124cc8,001254bc
+001fdc28,High,00124cc8,FUN_00124cc8,00124f60
+001fdc28,High,00124cc8,FUN_00124cc8,001254c4
+001fdc30,Inactive,00124cc8,FUN_00124cc8,00124ff4
+001fdc30,Inactive,00124cc8,FUN_00124cc8,00125558
+001fdc78,goAIBike,001260f8,FUN_001260f8,00126178
+001fdc88,Bike_%d,001260f8,FUN_001260f8,001261c8
+001fdc90,PLAYER 1,00126b2c,FUN_00126b2c,00126d18
+001fdc90,PLAYER 1,00126f84,FUN_00126f84,001271dc
+001fdca0,PLAYER 2,00126b2c,FUN_00126b2c,00126da0
+001fdca0,PLAYER 2,00126f84,FUN_00126f84,001271ec
+001fdcb0,go%s,00127d8c,FUN_00127d8c,00127f08
+001fde18,Settings,00129a0c,FUN_00129a0c,00129a30
+001fde28,Vibration P1,00129a80,FUN_00129a80,00129d8c
+001fde38,Vibration P2,00129a80,FUN_00129a80,00129da4
+001fde48,Show Game HUD,00129a80,FUN_00129a80,00129e10
+001fde58,Racer Arrows,00129a80,FUN_00129a80,00129e28
+001fde70,Chance Drafting,00129a80,FUN_00129a80,0012a114
+001fde80,Chance Burst,00129a80,FUN_00129a80,0012a138
+001fde90,Demo Mode Sign,00129a80,FUN_00129a80,0012a314
+001fdea0,Replay,00129a80,FUN_00129a80,0012a338
+001fdea8,Sound_Doppler,00129a80,FUN_00129a80,0012a368
+001fdeb8,Idle,00129a80,FUN_00129a80,0012a410
+001fdec0, Idle delay,00129a80,FUN_00129a80,0012a434
+001fded0,Show Map,00129a80,FUN_00129a80,0012a7c0
+001fdee0, Map Rotate,00129a80,FUN_00129a80,0012a7d4
+001fdef0, Map Scale,00129a80,FUN_00129a80,0012a7ec
+001fdf00, Map Origin X,00129a80,FUN_00129a80,0012a804
+001fdf10, Map Origin Y,00129a80,FUN_00129a80,0012a840
+001fdf20,Show Waypoints,00129a80,FUN_00129a80,0012a984
+001fdf30,Force Bonus,00129a80,FUN_00129a80,0012a9f0
+001fe0f0,Loading,0012fa68,FUN_0012fa68,0012fb2c
+001fe0f0,Loading,001302ec,FUN_001302ec,001304c8
+001fe0f0,Loading,001302ec,FUN_001302ec,00130590
+001fe0f0,Loading,00130de8,FUN_00130de8,00130f68
+001fe100,Title,0012f56c,FUN_0012f56c,0012f634
+001fe100,Title,0012fe84,FUN_0012fe84,0012ff64
+001fe100,Title,0012ffbc,FUN_0012ffbc,00130278
+001fe108,WAD/boot.WAD,0012f6ac,FUN_0012f6ac,0012f6d4
+001fe118,Boot,0012f990,FUN_0012f990,0012f9ac
+001fe120,WAD_boot,0012f9c8,FUN_0012f9c8,0012fa38
+001fe130,Unlock,0012fe84,FUN_0012fe84,0012ff34
+001fe138,BestOfSeries,0012fe84,FUN_0012fe84,0012ff5c
+001fe148,Shell,0012fe84,FUN_0012fe84,0012ff7c
+001fe150,WAD_frontend,0012ffbc,FUN_0012ffbc,0013028c
+001fe160,WAD/bikes.WAD,001302ec,FUN_001302ec,00130380
+001fe170,WAD/hud_2ph.WAD,001302ec,FUN_001302ec,00130414
+001fe180,WAD/hud_2pv.WAD,001302ec,FUN_001302ec,00130420
+001fe190,WAD/hud_1p.WAD,001302ec,FUN_001302ec,0013042c
+001fe1a0,HUD2PH,00130628,FUN_00130628,00130930
+001fe1a8,HUD2PV,00130628,FUN_00130628,00130938
+001fe1b8,WAD_01,00130a00,FUN_00130a00,00130b2c
+001fe1c0,WAD_level_01,00130a00,FUN_00130a00,00130b48
+001fe1d0,WAD/mini_1p.WAD,00130de8,FUN_00130de8,00130e30
+001fe1e0,WAD/mini_2p.WAD,00130de8,FUN_00130de8,00130ecc
+001fe1f0,MiniP1,001312bc,FUN_001312bc,001312e4
+001fe1f8,MiniP2,001312bc,FUN_001312bc,001312f4
+001fe200,WAD_mini_1p,00131318,FUN_00131318,001313a8
+001fe210,WAD_mini_2p,00131318,FUN_00131318,001313bc
+001fe290,SCR_DBCam,00131f24,FUN_00131f24,00131f50
+001fe2a0,SCR_ReplayCam,00131f24,FUN_00131f24,00131f8c
+001fe2b0,SCR_DBPlay,00131f24,FUN_00131f24,00131fd4
+001fe2c0,SCR_DBSky,00131f24,FUN_00131f24,0013201c
+001fe2d0,SCR_Fog,00131f24,FUN_00131f24,00132064
+001fe2d8,SCR_FarClip,00131f24,FUN_00131f24,001320ac
+001fe2e8,SCR_DBAI,00131f24,FUN_00131f24,001320f4
+001fe2f8,SCR_DBRaceCtrl,00131f24,FUN_00131f24,0013213c
+001fe308,SCR_Settings,00131f24,FUN_00131f24,00132184
+001fe318,SCR_DBGameCtrl,00131f24,FUN_00131f24,001321cc
+001fe328,SCR_DBDEMOLOGO,00131f24,FUN_00131f24,00132214
+001fe338,SCR_Replay,00131f24,FUN_00131f24,0013225c
+001fe348,DBBreakable,00131f24,FUN_00131f24,001322ac
+001fe358,DBBreakableR,00131f24,FUN_00131f24,001322f8
+001fe368,DBBreakableX,00131f24,FUN_00131f24,00132344
+001fe378,DBBreakableZ,00131f24,FUN_00131f24,00132390
+001fe388,DBCollectable,00131f24,FUN_00131f24,001323d4
+001fe398,DBInstantBonus,00131f24,FUN_00131f24,0013241c
+001fe3a8,WAD/shell.WAD,00131f24,FUN_00131f24,00132498
+001fe3b8,hardBoundary,00132544,FUN_00132544,00132558
+001fe3c8,NotDriveable,00132544,FUN_00132544,00132564
+001fe3d8,NoScrapeSlow,00132544,FUN_00132544,00132578
+001fe3e8,NoJumpBoost,00132544,FUN_00132544,0013258c
+001fe3f8,doubleSided,00132544,FUN_00132544,001325a0
+001fe408,OutTurnCamera,00132544,FUN_00132544,001325b4
+001fe418,OutTurnFactor,00132544,FUN_00132544,001325c8
+001fe428,InLoopFactor,00132544,FUN_00132544,001325dc
+001fe438,StaticFriction,00132544,FUN_00132544,001325f0
+001fe448,KineticFriction,00132544,FUN_00132544,00132604
+001fe458,RollingFriction,00132544,FUN_00132544,00132618
+001fe468,MagAttraction,00132544,FUN_00132544,0013262c
+001fe478,DeathSurface,00132544,FUN_00132544,00132640
+001fe488,SpeedModifier,00132544,FUN_00132544,00132654
+001fe498,GravityModifier,00132544,FUN_00132544,00132668
+001fe4a8,BoostSurface,00132544,FUN_00132544,0013267c
+001fe4b8,SheetFX,00132544,FUN_00132544,00132690
+001fe4c0,VehicleDebug,001326ac,FUN_001326ac,001326f0
+001fe4d0,AI Debug,001326ac,FUN_001326ac,00132724
+001fe4e0,Gravity,001326ac,FUN_001326ac,00132750
+001fe4e8,SCR_MVLight,001326ac,FUN_001326ac,001327d8
+001fe4f8,goRace,0013288c,FUN_0013288c,001328ac
+001fe500,CXT_default,0013288c,FUN_0013288c,001328c4
+001fe6e8,/System/Sound,00132974,FUN_00132974,00132ad4
+001fe6f8,Music,00132974,FUN_00132974,00132b40
+001fe700,Movie,00132974,FUN_00132974,00132b70
+001fe788,DB_WAD,00132ea4,FUN_00132ea4,00132ec8
+001fe790,hfsmDBShell,001345a8,FUN_001345a8,00134734
+001fe860,NONE,00188d60,FUN_00188d60,00188d98
+001fe888,BallHull,0013d950,FUN_0013d950,0013d980
+001fe898,mCDbgHdr,0013d950,FUN_0013d950,0013da0c
+001fe8a8,SheetHdr,0013d950,FUN_0013d950,0013da84
+001fe8e0,Root,00147080,init_heap_like,001470cc
+001febd0,        ,0013fdc8,FUN_0013fdc8,0013fe64
+001febe0,UNPACK,0013fdc8,FUN_0013fdc8,0013fe94
+001febf0, [i],0013fdc8,FUN_0013fdc8,0013fee0
+001fec30,[-s],0013fdc8,FUN_0013fdc8,00140174
+001fec48, 0x%3x,0013fdc8,FUN_0013fdc8,001401c0
+001fec50, <%3d words> ,0013fdc8,FUN_0013fdc8,00140240
+001fec68, unknown (0x%x),0013fdc8,FUN_0013fdc8,001402bc
+001fec80, <- unaligned,00140304,FUN_00140304,0014031c
+001fec90,%8x:,0014036c,FUN_0014036c,001403c4
+001fed28,"%8x:
+",00140784,FUN_00140784,001407d8
+001fed30,Fog_Far,001418a4,FUN_001418a4,001418cc
+001fed38,Fog_FarDec,001418a4,FUN_001418a4,00141914
+001fed48,Fog_FarDecDec,001418a4,FUN_001418a4,00141944
+001fed58,Fog_R,001418a4,FUN_001418a4,00141984
+001fed60,Fog_G,001418a4,FUN_001418a4,001419a8
+001fed68,Fog_B,001418a4,FUN_001418a4,001419cc
+001fed70,Fog_A,001418a4,FUN_001418a4,001419f0
+001fed78,Dynamic,001a4520,FUN_001a4520,001a4548
+001fede0,SCR_CheckBack,00144b38,FUN_00144b38,00144b74
+001fedf0,SCR_SkyBox,00144ca8,FUN_00144ca8,00144cdc
+001fedf0,SCR_SkyBox,00145b90,FUN_00145b90,00145c28
+001fee00,SCR_Steam,00144ca8,FUN_00144ca8,00144d28
+001fee10,SCR_ColourSteam,00144ca8,FUN_00144ca8,00144d74
+001fee20,SCR_MatView,00144dc4,FUN_00144dc4,00144dec
+001fee30,The_Viewport,00144e48,FUN_00144e48,00144e60
+001fee30,The_Viewport,00144e48,FUN_00144e48,00144f44
+001fee30,The_Viewport,00144e48,FUN_00144e48,00144f54
+001fee30,The_Viewport,00145010,FUN_00145010,00145154
+001fee40,The_Viewport2,00144e48,FUN_00144e48,00144e78
+001fee40,The_Viewport2,00144e48,FUN_00144e48,00144fa0
+001fee40,The_Viewport2,00144e48,FUN_00144e48,00144fb0
+001fee40,The_Viewport2,00145010,FUN_00145010,0014526c
+001fee50,CAM_defCamera,00145010,FUN_00145010,0014501c
+001fee60,SCR_MV,00145360,FUN_00145360,00145388
+001fee68,SCR_MVLight,00145360,FUN_00145360,001453c0
+001fee78,SCR_MVCam,00145360,FUN_00145360,00145404
+001fee88,SCR_DBSky,00145b90,FUN_00145b90,00145c18
+001fee98,SCR_TV,00146708,FUN_00146708,00146730
+001feee8,callback,00148b78,FUN_00148b78,00148bcc
+001fef08,"---
+",0014d658,FUN_0014d658,0014d67c
+001fef08,"---
+",0014d658,FUN_0014d658,0014d68c
+001fef30,%s/%s,0014dc68,FUN_0014dc68,0014dc94
+001fef30,%s/%s,00184488,FUN_00184488,001844cc
+001fef30,%s/%s,00184540,FUN_00184540,00184584
+001fef30,%s/%s,001845fc,FUN_001845fc,00184640
+001fef30,%s/%s,001846b8,FUN_001846b8,001846d4
+001fef30,%s/%s,00184798,FUN_00184798,001847ec
+001fef30,%s/%s,0018483c,FUN_0018483c,0018488c
+001fef30,%s/%s,001869ec,FUN_001869ec,00186a44
+001fef40,icon.sys,0014e50c,FUN_0014e50c,0014e618
+001fefb0,iconsys,0014e50c,FUN_0014e50c,0014e5f8
+001fefd0,"fooooo
+",0014e978,FUN_0014e978,0014e984
+001fefd8,"load '%s'
+",0014ec20,FUN_0014ec20,0014ec38
+001feff0,"[ Error ] %s
+",0014f340,FUN_0014f340,0014f354
+001ff040,cdrom0,00150728,FUN_00150728,00150788
+001ff050,%s%s,00150728,FUN_00150728,00150834
+001ff050,%s%s,00182880,FUN_00182880,00182a70
+001ff050,%s%s,00182b70,FUN_00182b70,00182c68
+001ff058,%s:%s,00150728,FUN_00150728,0015083c
+001ff058,%s:%s,00150728,FUN_00150728,0015086c
+001ff060,host0,00150728,FUN_00150728,00150860
+001ff060,host0,00150728,FUN_00150728,00150864
+001ff108,(NULL),0015bc14,FUN_0015bc14,0015bc44
+001ff110,_level,0015bfc8,FUN_0015bfc8,0015c010
+001ff130,FS_Result,0015c158,FUN_0015c158,0015c1b8
+001ff130,FS_Result,0015c30c,FUN_0015c30c,0015c368
+001ff140,FSCommand:,0015c508,FUN_0015c508,0015c52c
+001ff198,MDL_%s,0016205c,FUN_0016205c,00162068
+001ff1a0,FLP_%s,0016205c,FUN_0016205c,001620ac
+001ff1c8,MAT_TexturedDMA,00167dc4,FUN_00167dc4,00167f70
+001ff1d8,MAT_GouraudDMA,00167dc4,FUN_00167dc4,00167fb4
+001ff250,bbox.min.x,00174118,FUN_00174118,001748cc
+001ff260,bbox.min.y,00174118,FUN_00174118,00174918
+001ff270,bbox.min.z,00174118,FUN_00174118,00174964
+001ff280,bbox.max.x,00174118,FUN_00174118,001749b0
+001ff290,bbox.max.y,00174118,FUN_00174118,001749fc
+001ff2a0,bbox.max.z,00174118,FUN_00174118,00174a48
+001ff2b0,firstLeafDepth,00174118,FUN_00174118,00174a88
+001ff2c0,height,00174118,FUN_00174118,00174acc
+001ff2c8,maxLeafPrims,00174118,FUN_00174118,00174b10
+001ff2d8,numLeaves,00174118,FUN_00174118,00174b54
+001ff2e8,numTotalNodes,00174118,FUN_00174118,00174be4
+001ff2f8,numTotalSets,00174118,FUN_00174118,00174cb0
+001ff308,numTotalQuads,00174118,FUN_00174118,00174d7c
+001ff318,numTotalTris,00174118,FUN_00174118,00174dc0
+001ff328,numTotalVerts,00174118,FUN_00174118,00174e04
+001ff338,totalSize,00174118,FUN_00174118,00174e5c
+001ff368,SND_GLASSBREAK,0017a2ac,FUN_0017a2ac,0017a36c
+001ff390,SoundEmitter,0017b534,FUN_0017b534,0017b70c
+001ff3a0,SoundEmitterR,0017b534,FUN_0017b534,0017b734
+001ff3b0,SoundEmitterX,0017b534,FUN_0017b534,0017b754
+001ff3c0,/System/Sound,0017b534,FUN_0017b534,0017b788
+001ff3c0,/System/Sound,0017d8e4,FUN_0017d8e4,0017db10
+001ff3c0,/System/Sound,00185800,FUN_00185800,00185898
+001ff3d0,Doppler,0017b534,FUN_0017b534,0017b838
+001ff3d8,Directionality,0017b534,FUN_0017b534,0017b85c
+001ff3e8,Doppler Limit,0017b534,FUN_0017b534,0017b88c
+001ff3f8,Emitter Spheres,0017b534,FUN_0017b534,0017b8b0
+001ff4c0,SBK_,0017c92c,FUN_0017c92c,0017c95c
+001ff4c8,sound/%s.bnk,0017c92c,FUN_0017c92c,0017c998
+001ff4d8,SB_%s,0017c92c,FUN_0017c92c,0017c9d0
+001ff5a0,Free SRAM,0017d8e4,FUN_0017d8e4,0017db28
+001ff5b0,Largest block,0017d8e4,FUN_0017d8e4,0017db4c
+001ff5c0,Stereo,0017d8e4,FUN_0017d8e4,0017db7c
+001ff5c8,Max Engines,0017d8e4,FUN_0017d8e4,0017db88
+001ff638,CD_BASE,00182880,FUN_00182880,00182a54
+001ff640,MKDIR,00182880,FUN_00182880,00182a94
+001ff650,SET_TWEAK,00182880,FUN_00182880,00182ad4
+001ff660,cdrom0:\%s;1,00182b70,FUN_00182b70,00182c2c
+001ff670,host0:%s,00182b70,FUN_00182b70,00182c48
+001ff6f8,IOP_MOD/%s,00183844,FUN_00183844,00183868
+001ff6f8,IOP_MOD/%s,001838b8,FUN_001838b8,0018390c
+001ff788,IOPRP214.IMG,001838b8,FUN_001838b8,00183914
+001ff7e0,Tweak.txt,00184afc,FUN_00184afc,00184b38
+001ff808,make directory,001850c4,FUN_001850c4,001850e0
+001ff818,create file,00185110,FUN_00185110,0018513c
+001ff828,create file p1,0018516c,FUN_0018516c,001851a0
+001ff828,create file p1,001851d8,FUN_001851d8,00185214
+001ff838,execute file,00185254,FUN_00185254,00185270
+001ff848,(%s) -> (%s),00185318,FUN_00185318,00185344
+001ff858,"delete group
+",00185388,FUN_00185388,001853a8
+001ff868,SOMEGROUP,00185388,FUN_00185388,00185394
+001ff878,getTweakPtr,001853d8,FUN_001853d8,001853f4
+001ff888,.PROCESS,00185578,FUN_00185578,00185584
+001ff898,/System,00185800,FUN_00185800,00185874
+001ff8a0,/System/Memory,00185800,FUN_00185800,00185880
+001ff8b0,/System/Video,00185800,FUN_00185800,0018588c
+001ff8c0,/Artist,00185800,FUN_00185800,00185970
+001ff8c8,/Projects,00185800,FUN_00185800,001859a4
+001ff8d8,/Resources,00185800,FUN_00185800,00185a28
+001ff8e8,/SModelView,00185800,FUN_00185800,00185a38
+001ffb28,DefWadContext,00189d64,FUN_00189d64,00189d7c

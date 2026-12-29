@@ -1,0 +1,21 @@
+# Build artifacts and local test output
+build/
+*.o
+*.a
+__pycache__/
+
+# Game data and disc images (never commit)
+*.iso
+*.bin
+*.cue
+*.chd
+*.elf
+*.ps2
+*.ppm
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.state
+*.sstate
+*.dmp
