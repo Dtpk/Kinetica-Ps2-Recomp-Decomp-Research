@@ -2,11 +2,27 @@
 
 # ps2-native-recomp
 
-> **Kinetica source-only fork:** this fork adds the Kinetica launcher
-> (`run-kinetica.sh`) and host/GPU tweaks. No game data is included. See
-> [`KINETICA.md`](KINETICA.md) for the quick start: put your own disc image in
-> `dvd/` and build/run with `scripts/setup.sh`, `scripts/port.sh`, and
-> `./run-kinetica.sh`.
+## Kinetica quick start (source-only fork)
+
+This fork adds the Kinetica launcher (`run-kinetica.sh`) and host/GPU tweaks, including the quick-menu VSync toggle. **No game data is included in this repository** (no ISO, extracted ELF, generated game code, build output, saves, or screenshots).
+
+1. Put your own legally obtained Kinetica disc image in `dvd/` (for example `dvd/kinetica.iso`).
+2. Build from scratch:
+
+```bash
+bash scripts/setup.sh --native-only
+bash scripts/port.sh kinetica dvd/kinetica.iso --native-only
+```
+
+3. Run:
+
+```bash
+./run-kinetica.sh
+```
+
+`run-kinetica.sh` auto-detects the image in `dvd/` and also accepts `--disc /path/to/kinetica.iso`. If you already have `build/native-kinetica` and `games/kinetica` built locally, just put your ISO in `dvd/` and run `./run-kinetica.sh` — no rebuild is needed. See [`KINETICA.md`](KINETICA.md) for details.
+
+---
 
 Turns a PS2 game disc you own into a native Windows or Linux program by static recompilation: the code of the PS2's
 main processor is translated to C++ and compiled, and the rest of the console is emulated. 94 games work as far as they
