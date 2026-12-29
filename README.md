@@ -25,6 +25,14 @@ The recomp features controller support and key remapping for keyboard users grap
 
 "118 functions of 2886 functions figured out"
 
+## Decomp notes
+
+- `CHECKLIST.md` tracks subsystem progress and the current resume point.
+- `notes/` holds the evidence, session logs, `symbols.csv`, and per-function notes (`notes/functions/`).
+- `src/` and `include/` contain the decompiled C++ that has been oracle-verified.
+- `tests/` and `scripts/run_verify.sh` compare that C++ against the generated recomp units.
+- The source-only recomp fork is on the `recomp` branch of this repository. Build it with your own disc image as described in that branch's `README.md` / `KINETICA.md`, then run `bash scripts/run_verify.sh` from the decomp checkout with the recomp tree at `../tools/ps2-native-recomp`.
+
 Some screen shots of the recomp....
 
 <div align="center">
