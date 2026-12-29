@@ -1,6 +1,11 @@
 <div align="center">
 <img width="100%" alt="Kinetica" src="https://github.com/user-attachments/assets/772e227f-1b40-4b96-8c88-4c87fbbb7d99" />
 
+
+> ### Progress: `118 of 2886` functions (4.09%)
+> `█░░░░░░░░░░░░░░░░░░░`
+
+
   
 </div>
 
