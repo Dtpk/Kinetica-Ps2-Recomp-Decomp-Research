@@ -1,11 +1,6 @@
 <div align="center">
 <img width="100%" alt="Kinetica" src="https://github.com/user-attachments/assets/772e227f-1b40-4b96-8c88-4c87fbbb7d99" />
 
-
-<p align="center
-<img width="800" height="450" alt="matrixrain-118-of-2886-functions" src="https://github.com/user-attachments/assets/cd05670b-3fe5-4e30-9791-01dd691e6b85" />
-  </p>
-
   
 </div>
 
