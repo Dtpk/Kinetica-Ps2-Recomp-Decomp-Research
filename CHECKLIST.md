@@ -48,7 +48,21 @@ Status legend: `[ ]` todo, `[~]` in progress, `[x]` done, `[!]` blocked (note wh
   initializer, and per-frame object update) plus WAD helpers in
   `src/wad_helpers.cpp` (`0012F448` level path helper, `001302EC` level WAD
   loader, `00132EA4` `DB_WAD` check)
-- [ ] Renderer/GIF/GS path
+- [ ] Renderer/GIF/GS path — split because this is larger than File I/O/WAD
+  (rough estimate ~100–200 game functions plus SDK boundary mapping):
+  - [ ] SDK graphics boundaries + GS/GIF/DMA2 primitives — **small/medium**
+    (~20–40 game functions; map/classify the 19 remaining `todo` functions in
+    `0x1AAA04..0x1AC7B8` as `libgraph`/`libdma` boundaries, add deterministic
+    boundary stubs, and decompile the direct GS/GIF/DMA-channel-2 register
+    helpers and packet/DMA submission primitives)
+  - [ ] GS/display-env/frame path — **medium** (~30–60 game functions;
+    display/draw-env setup, `GSHandler` `001870F0`, and frame setup around
+    `0018747C`, `00181A20`, `00181EDC`, plus viewport/fog/skybox/camera
+    setup; include adjacent 3D vector math helpers `00186B14`/`00186DC0` if
+    they belong here)
+  - [ ] Materials/prims/textures/sheets — **large** (~50–100 game functions;
+    `MAT_TexturedDMA`/`MAT_GouraudDMA`, trail/skid/shadow materials, sheet/
+    particle/model primitive and texture submission paths)
 - [ ] VU0/VU1/microprogram interface
 - [ ] Audio (989snd/streams)
 - [ ] Input/pad/camera
@@ -61,6 +75,11 @@ Status legend: `[ ]` todo, `[~]` in progress, `[x]` done, `[!]` blocked (note wh
 - Current oracle status: 231/231 checks pass across `verify_unit_0030` (9),
   `verify_boot` (9), `verify_helpers` (21), and `verify_fileio` (192);
   118 functions verified total.
+- Renderer/GIF/GS size labels are estimates from the generated call graph and
+  hardware-register/xref scan, not a fixed scope; `VU0/VU1/microprogram` and
+  IPU/movie DMA code are separate and excluded from the renderer sub-checkboxes.
+- Renderer oracle work will need explicit handling/tracing for GS/GIF/DMA
+  register and packet side effects in addition to normal RAM comparison.
 - File I/O / WAD status: complete for the tracked VFS/WAD loading scope;
   all `unit_0021` VFS methods and `0012F448`/`001302EC`/`00132EA4` are
   decompiled and oracle-verified via `tests/verify_fileio.cpp`. `00186B14`
